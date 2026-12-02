@@ -4,7 +4,7 @@
 
 # Didar Ali
 
-### Machine Learning Engineer · Artificial Intelligence Engineer · Data Engineer · Data Analyst · Computer Systems Engineer · Python Developer
+### Machine Learning Engineer, Artificial Intelligence Engineer, Data Engineer, Data Analyst, Computer Systems Engineer, and Python Developer
 
 I build production-minded machine learning applications, reliable data pipelines, and Linux systems software, from raw data and model evaluation to deployed, usable services.
 
@@ -25,13 +25,13 @@ Rawalpindi, Pakistan · Open to roles and relocation
 
 I am a Computer Systems Engineering graduate of the University of Engineering and Technology (UET) Peshawar (2021 to 2025). I work across applied machine learning, data engineering, and systems programming, and I care about making technical work reproducible, measurable, and useful to the people who depend on it.
 
-| Role focus                | What I do                                                                                                                                                                |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Role focus | What I do |
+|---|---|
 | Machine Learning Engineer | Natural language processing, speech recognition, computer vision, Optical Character Recognition (OCR), model fine-tuning, evaluation, and serving models through FastAPI |
-| Data Engineer             | Multi-stage Python and SQL pipelines, chunked ingestion of large datasets, data validation, and reproducible workflows                                                   |
-| Data Analyst              | Exploratory analysis, forecasting, SQL analysis, and Power BI dashboards                                                                                                 |
-| Computer Systems Engineer | C and C++ on Linux, POSIX interfaces, the `/proc` file system, file system design, and terminal applications                                                             |
-| Python Developer          | Backend services, data tooling, and machine learning applications in modern Python                                                                                       |
+| Data Engineer | Multi-stage Python and SQL pipelines, chunked ingestion of large datasets, data validation, and reproducible workflows |
+| Data Analyst | Exploratory analysis, forecasting, SQL analysis, and Power BI dashboards |
+| Computer Systems Engineer | C and C++ on Linux, POSIX interfaces, the `/proc` file system, file system design, and terminal applications |
+| Python Developer | Backend services, data tooling, and machine learning applications in modern Python |
 
 ---
 
@@ -100,17 +100,51 @@ An in-memory, Unix-like file system with permissions, links, file input and outp
 
 ## Technical Skills
 
-| Area                   | Tools and technologies                                                                                                |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Languages              | Python, C, C++, SQL, Bash                                                                                             |
-| Machine learning       | PyTorch, TensorFlow, scikit-learn, Transformers, Natural Language Processing, computer vision, OCR, speech processing |
-| Data                   | Pandas, NumPy, SciPy, PostgreSQL, SQLite, Power BI, DAX                                                               |
-| Backend and deployment | FastAPI, Docker, Redis, Git, GitHub                                                                                   |
-| Systems                | Linux, POSIX, ncurses, `/proc`, file system design                                                                    |
+| Area | Tools and technologies |
+|---|---|
+| Languages | Python, C, C++, SQL, Bash |
+| Machine learning | PyTorch, TensorFlow, scikit-learn, Transformers, Natural Language Processing, computer vision, OCR, speech processing |
+| Data | Pandas, NumPy, SciPy, PostgreSQL, SQLite, Power BI, DAX |
+| Backend and deployment | FastAPI, Docker, Redis, Git, GitHub |
+| Systems | Linux, POSIX, ncurses, `/proc`, file system design |
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,bash,linux,pytorch,tensorflow,sklearn,fastapi,postgres,sqlite,docker,git,github&perline=7" alt="Python, C, C++, Bash, Linux, PyTorch, TensorFlow, scikit-learn, FastAPI, PostgreSQL, SQLite, Docker, Git, GitHub" />
+
+</div>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<a href="https://github.com/didar-ali-deed">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=0D1117&stroke=1E293B&ring=7C3AED&fire=06B6D4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=06B6D4&sideLabels=06B6D4&dates=94A3B8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=FFFFFF&stroke=E2E8F0&ring=7C3AED&fire=0891B2&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0891B2&sideLabels=0891B2&dates=64748B" />
+    <img height="175" src="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=0D1117&stroke=1E293B&ring=7C3AED&fire=06B6D4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=06B6D4&sideLabels=06B6D4&dates=94A3B8" alt="GitHub daily contribution streak for Didar Ali" />
+  </picture>
+</a>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/contribution-graph.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/contribution-graph-dark.svg" alt="GitHub contribution graph and daily activity summary for Didar Ali" />
+</picture>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" />
+</picture>
+
+<sub>Streak card by <a href="https://github.com/DenverCoder1/github-readme-streak-stats">GitHub Readme Streak Stats</a>. Contribution graph and snake animation refreshed daily through <a href="https://github.com/didar-ali-deed/didar-ali-deed/blob/main/.github/workflows/snake.yml">GitHub Actions</a>.</sub>
 
 </div>
 
@@ -126,7 +160,7 @@ An in-memory, Unix-like file system with permissions, links, file input and outp
 
 <div align="center">
 
-**Open to opportunities as a Machine Learning Engineer, Data Engineer, Computer Systems Engineer, or Python Developer.**
+**Open to opportunities as a Machine Learning Engineer, Artificial Intelligence Engineer, Data Engineer, Data Analyst, Computer Systems Engineer, or Python Developer.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:06B6D4,100:7C3AED&section=footer" width="100%" alt="" />
 
