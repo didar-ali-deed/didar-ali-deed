@@ -1,205 +1,133 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:111827,45:7C3AED,100:06B6D4&text=Didar%20Ali&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=AI%20%2F%20ML%20%E2%80%A2%20DATA%20%E2%80%A2%20SYSTEMS&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Didar Ali — AI, data, and systems" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:111827,45:7C3AED,100:06B6D4&text=Didar%20Ali&fontColor=FFFFFF&fontSize=56&fontAlignY=38&desc=MACHINE%20LEARNING%20%E2%80%A2%20DATA%20ENGINEERING%20%E2%80%A2%20SYSTEMS&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Didar Ali: machine learning, data engineering, and systems" />
 
-### AI/ML Engineer · Data Analyst · Computer Systems Engineer
+# Didar Ali
 
-I build practical machine learning applications, dependable data pipelines, and Linux systems—from raw data and model evaluation to usable software.
+### Machine Learning Engineer · Artificial Intelligence Engineer · Data Engineer · Data Analyst · Computer Systems Engineer · Python Developer
+
+I build production-minded machine learning applications, reliable data pipelines, and Linux systems software, from raw data and model evaluation to deployed, usable services.
 
 <a href="https://didar-ali.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/didar-ali-deed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:didarali1129@gmail.com"><img src="https://img.shields.io/badge/Email-DB4437?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/didar-ali-deed?tab=repositories"><img src="https://img.shields.io/badge/Projects-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub projects" /></a>
+<a href="https://github.com/didar-ali-deed?tab=repositories"><img src="https://img.shields.io/badge/Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 
 <br />
 
-📍 Rawalpindi, Pakistan &nbsp; · &nbsp; Open to roles and relocation
+Rawalpindi, Pakistan · Open to roles and relocation
 
 </div>
 
 ---
 
-## ✦ About
+## About
 
-Computer Systems Engineering graduate from **UET Peshawar** (2021–2025), working across applied AI, analytics, and backend systems. I care about making technical work reproducible, measurable, and useful.
+I am a Computer Systems Engineering graduate of the University of Engineering and Technology (UET) Peshawar (2021 to 2025). I work across applied machine learning, data engineering, and systems programming, and I care about making technical work reproducible, measurable, and useful to the people who depend on it.
 
-<table>
-<tr>
-<td width="33%" valign="top">
+| Role focus                | What I do                                                                                                                                                                |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Machine Learning Engineer | Natural language processing, speech recognition, computer vision, Optical Character Recognition (OCR), model fine-tuning, evaluation, and serving models through FastAPI |
+| Data Engineer             | Multi-stage Python and SQL pipelines, chunked ingestion of large datasets, data validation, and reproducible workflows                                                   |
+| Data Analyst              | Exploratory analysis, forecasting, SQL analysis, and Power BI dashboards                                                                                                 |
+| Computer Systems Engineer | C and C++ on Linux, POSIX interfaces, the `/proc` file system, file system design, and terminal applications                                                             |
+| Python Developer          | Backend services, data tooling, and machine learning applications in modern Python                                                                                       |
 
-**🤖 AI & Machine Learning**  
-NLP, speech, computer vision, OCR, model evaluation, and FastAPI services.
+---
 
-</td>
-<td width="33%" valign="top">
+## Experience
 
-**📊 Data & Analytics**  
-Python and SQL pipelines, forecasting, exploratory analysis, and Power BI.
+### Artificial Intelligence Engineer I, Xflow Research Inc., Islamabad
+*February to May 2026*
 
-</td>
-<td width="33%" valign="top">
+- Built a face recognition and anti-spoofing system for remote identity verification.
+- Developed OCR workflows that extract and validate fields from identity cards and passports.
+- Integrated Near Field Communication (NFC) e-passport chip reading with OCR and Machine Readable Zone (MRZ) data inside backend verification workflows.
 
-**⚙️ Systems**  
-C/C++ on Linux, POSIX, `/proc`, file systems, and terminal applications.
+---
 
-</td>
-</tr>
-</table>
+## Projects
 
-## ✦ Experience
+Every project below links to its source code. Each entry follows the same format: what it is, what it achieved, and what it is built with.
 
-**AI Engineer I** · Xflow Research Inc., Islamabad  
-*February–May 2026*
+### Machine Learning
 
-- Built a face recognition and anti-spoofing system for identity verification.
-- Developed OCR workflows to extract and validate identity-card and passport fields.
-- Integrated NFC e-passport chip reading with OCR and MRZ data in backend verification workflows.
+#### [Identity Verification System](https://github.com/didar-ali-deed/Identity-Verification-System)
+A Know Your Customer (KYC) research and demonstration prototype with document extraction, liveness checks, weighted verification scoring, and audit logging. It is a prototype, not a certified KYC product.
+**Stack:** FastAPI, PostgreSQL, Redis, Docker
 
-## ✦ Selected work
+#### [Vocal Sentiments: Speech Emotion Recognition](https://github.com/didar-ali-deed/Vocal-Sentiment-SER)
+Fine-tuned Wav2Vec2 on the RAVDESS and TESS speech datasets. The published study reports **79.01% accuracy**.
+**Stack:** PyTorch, Transformers, Librosa
 
-<table>
-<tr>
-<td width="50%" valign="top">
+#### [BERT Sentiment Analysis](https://github.com/didar-ali-deed/sentiment-analysis-bert-fastapi-imdb)
+An IMDb review sentiment model served through a FastAPI backend with a React front end. The repository reports **93.66% test accuracy**.
+**Stack:** BERT, FastAPI, React
 
-### 🤖 AI & Machine Learning
+#### [AI Health Super App](https://github.com/didar-ali-deed/health-ai-super-app) · [Live demo](https://health-ai-super-app-deed.streamlit.app)
+Interactive demonstrations for diabetes prediction, Parkinson's screening, and pneumonia image classification. Built for learning and screening exploration, not for medical diagnosis.
+**Stack:** Python, Streamlit
 
-**[Identity Verification System](https://github.com/didar-ali-deed/Identity-Verification-System)**  
-KYC research/demo prototype with document extraction, liveness checks, weighted verification, and audit logging.  
-<sub>FastAPI · PostgreSQL · Redis · Docker</sub>  
-<sub>Prototype, not a certified KYC product.</sub>
+### Data Engineering and Analytics
 
-<br />
+#### [UCI Retail Observatory](https://github.com/didar-ali-deed/advanced-data-analytics-ml-pipeline)
+A reproducible 25-stage retail analytics pipeline with SQL analysis, a Power BI report, and demand forecasting. The Ridge regression model achieved an **8.1% lower holdout Mean Absolute Error (MAE)** than the same-weekday baseline.
+**Stack:** Python, SQL, Power BI
 
-**[Vocal Sentiments — Speech Emotion Recognition](https://github.com/didar-ali-deed/Vocal-Sentiment-SER)**  
-Wav2Vec2 fine-tuning on RAVDESS and TESS. Published study reports **79.01% accuracy**.  
-<sub>PyTorch · Transformers · Librosa</sub>
+#### [Customer Complaint Intelligence](https://github.com/didar-ali-deed/customer-complaint-intelligence)
+Chunked ingestion and analysis of approximately **18.1 million** Consumer Financial Protection Bureau (CFPB) complaints, with SQL analysis, narrative text mining, and Power BI exports.
+**Stack:** SQL, Natural Language Processing, Power BI
 
-<br />
+#### [NYC Taxi Pulse](https://github.com/didar-ali-deed/nyc-taxi-pulse)
+Analysis of **1 million** validated New York City Yellow Taxi trips, delivered as an interactive dashboard and a Power BI report.
+**Stack:** Python, SQLite, Streamlit, Power BI
 
-**[BERT Sentiment Analysis](https://github.com/didar-ali-deed/sentiment-analysis-bert-fastapi-imdb)**  
-IMDb sentiment model served with FastAPI and React; repository reports **93.66% test accuracy**.
+#### [NovaCart E-Commerce Analytics](https://github.com/didar-ali-deed/novacart-ecommerce-analytics)
+Twenty-five SQL queries and a four-page Power BI dashboard built on a synthetic e-commerce dataset.
+**Stack:** SQL, Power BI
 
-<br />
+### Systems Programming
 
-**[AI Health Super App](https://github.com/didar-ali-deed/health-ai-super-app)** · [Live demo](https://health-ai-super-app-deed.streamlit.app)  
-Interactive diabetes, Parkinson’s screening, and pneumonia image-classification demos.  
-<sub>For learning and screening exploration, not medical diagnosis.</sub>
+#### [Linux System Monitor](https://github.com/didar-ali-deed/linux-resource-monitor)
+A terminal monitor that reports CPU, memory, and process information by reading the Linux `/proc` file system.
+**Stack:** C, ncurses, Linux
 
-</td>
-<td width="50%" valign="top">
+#### [Virtual File System](https://github.com/didar-ali-deed/virtual-file-system)
+An in-memory, Unix-like file system with permissions, links, file input and output, and persistence.
+**Stack:** C
 
-### 📈 Data & Analytics
+---
 
-**[UCI Retail Observatory](https://github.com/didar-ali-deed/advanced-data-analytics-ml-pipeline)**  
-Reproducible 25-stage retail pipeline, SQL analysis, Power BI report, and forecasting. Ridge achieved **8.1% lower holdout MAE** than the same-weekday baseline.
+## Technical Skills
 
-<br />
-
-**[NYC Taxi Pulse](https://github.com/didar-ali-deed/nyc-taxi-pulse)**  
-Analysis of **1 million** validated NYC Yellow Taxi trips.  
-<sub>Python · SQLite · Streamlit · Power BI</sub>
-
-<br />
-
-**[NovaCart E-Commerce Analytics](https://github.com/didar-ali-deed/novacart-ecommerce-analytics)**  
-25 SQL queries and a four-page Power BI dashboard on a synthetic dataset.
-
-<br />
-
-**[Customer Complaint Intelligence](https://github.com/didar-ali-deed/customer-complaint-intelligence)**  
-Chunked ingestion and analysis of approximately **18.1 million** CFPB complaints with SQL, narrative NLP, and Power BI exports.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🐧 Systems programming
-
-**[Linux System Monitor](https://github.com/didar-ali-deed/linux-resource-monitor)** — C and ncurses monitor for CPU, memory, and processes via `/proc`.  
-**[Virtual File System](https://github.com/didar-ali-deed/virtual-file-system)** — In-memory Unix-like file system in C with permissions, links, file I/O, and persistence.
-
-</td>
-</tr>
-</table>
-
-## ✦ Tech stack
+| Area                   | Tools and technologies                                                                                                |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Languages              | Python, C, C++, SQL, Bash                                                                                             |
+| Machine learning       | PyTorch, TensorFlow, scikit-learn, Transformers, Natural Language Processing, computer vision, OCR, speech processing |
+| Data                   | Pandas, NumPy, SciPy, PostgreSQL, SQLite, Power BI, DAX                                                               |
+| Backend and deployment | FastAPI, Docker, Redis, Git, GitHub                                                                                   |
+| Systems                | Linux, POSIX, ncurses, `/proc`, file system design                                                                    |
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,bash,linux,pytorch,tensorflow,sklearn,fastapi,postgres,sqlite,docker,git,github&perline=7" alt="Python, C, C++, Bash, Linux, PyTorch, TensorFlow, scikit-learn, FastAPI, PostgreSQL, SQLite, Docker, Git, GitHub" />
 
-<br /><br />
-
-<img src="https://img.shields.io/badge/Data-Pandas%20%7C%20NumPy%20%7C%20SciPy-2563EB?style=flat-square" alt="Data tools: Pandas, NumPy, SciPy" />
-<img src="https://img.shields.io/badge/BI-Power%20BI%20%7C%20DAX-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI and DAX" />
-<img src="https://img.shields.io/badge/ML-NLP%20%7C%20CV%20%7C%20OCR-7C3AED?style=flat-square" alt="Machine learning: NLP, computer vision, OCR" />
-
 </div>
 
-## ✦ GitHub at a glance
+---
 
-<div align="center">
+## Research and Education
 
-<a href="https://github.com/didar-ali-deed/github-readme-stats">
-  <img height="180" src="https://didar-ali-deed.github.io/github-readme-stats/stats.svg" alt="GitHub stats for Didar Ali" />
-</a>
-<a href="https://github.com/didar-ali-deed/github-readme-stats">
-  <img height="180" src="https://didar-ali-deed.github.io/github-readme-stats/top-languages.svg" alt="Most used programming languages" />
-</a>
-
-<br />
-
-<a href="https://github.com/didar-ali-deed">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=0D1117&stroke=1E293B&ring=7C3AED&fire=06B6D4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=06B6D4&sideLabels=06B6D4&dates=94A3B8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=FFFFFF&stroke=E2E8F0&ring=7C3AED&fire=0891B2&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0891B2&sideLabels=0891B2&dates=64748B" />
-    <img height="175" src="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=0D1117&stroke=1E293B&ring=7C3AED&fire=06B6D4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=06B6D4&sideLabels=06B6D4&dates=94A3B8" alt="GitHub daily contribution streak for Didar Ali" />
-  </picture>
-</a>
-
-<br />
-
-<sub>Daily stats cards generated by <a href="https://github.com/didar-ali-deed/github-readme-stats">Didar Versions</a> and <a href="https://github.com/DenverCoder1/github-readme-streak-stats">GitHub Readme Streak Stats</a>.</sub>
-
-</div>
-
-## ✦ Contribution activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/contribution-graph.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/contribution-graph-dark.svg" alt="GitHub contribution graph and daily activity summary for Didar Ali" />
-</picture>
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" />
-</picture>
-
-<sub>Contribution graph and snake animation automatically refreshed daily via <a href=".github/workflows/snake.yml">GitHub Actions</a>.</sub>
-
-</div>
-
-## ✦ Education & research
-
-- **Publication:** Didar Ali *et al.*, [“Vocal Sentiments: Transformer Based Speech Emotion Recognition”](https://doi.org/10.21015/vtse.v13i3.2174), *VFAST Transactions on Software Engineering*, 13(3), 187–197 (2025).
-- **Education:** B.Sc. Computer Systems Engineering, University of Engineering and Technology, Peshawar (2021–2025).
-- **Certifications:** Google Data Analytics Professional Certificate · Google Cybersecurity Professional Certificate · NAVTTC Artificial Intelligence, PMYSDP Batch II (UET Peshawar, 2025).
+- **Publication:** Didar Ali *et al.*, ["Vocal Sentiments: Transformer Based Speech Emotion Recognition"](https://doi.org/10.21015/vtse.v13i3.2174), *VFAST Transactions on Software Engineering*, 13(3), 187 to 197 (2025).
+- **Education:** B.Sc. Computer Systems Engineering, University of Engineering and Technology, Peshawar (2021 to 2025).
+- **Certifications:** Google Data Analytics Professional Certificate, Google Cybersecurity Professional Certificate, and NAVTTC Artificial Intelligence (PMYSDP Batch II, UET Peshawar, 2025).
 
 ---
 
 <div align="center">
 
-**Open to opportunities in AI/ML engineering, data analytics and engineering, and computer systems.**
+**Open to opportunities as a Machine Learning Engineer, Data Engineer, Computer Systems Engineer, or Python Developer.**
 
-[Portfolio](https://didar-ali.vercel.app) · [LinkedIn](https://www.linkedin.com/in/didar-ali-deed) · [Email](mailto:didarali1129@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:06B6D4,100:7C3AED&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:06B6D4,100:7C3AED&section=footer" width="100%" alt="" />
 
 </div>
