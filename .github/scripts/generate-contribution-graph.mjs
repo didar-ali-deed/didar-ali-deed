@@ -92,6 +92,57 @@ function formatMonthYear(isoDate) {
   return `${MONTHS[month - 1]} ${year}`;
 }
 
+function getDateInTimeZone(timeZone = "Asia/Karachi") {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(new Date());
+
+  const values = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
+  return `${values.year}-${values.month}-${values.day}`;
+}
+
+function normalizeCalendarToLocalToday(calendar, timeZone = "Asia/Karachi") {
+  const weeks = (calendar.weeks || []).map((week) => ({
+    ...week,
+    contributionDays: [...(week.contributionDays || [])],
+  }));
+  const days = weeks
+    .flatMap((week) => week.contributionDays)
+    .sort((a, b) => a.date.localeCompare(b.date));
+
+  const today = getDateInTimeZone(timeZone);
+  let latestDate = days.at(-1)?.date;
+
+  if (!latestDate) {
+    return {
+      ...calendar,
+      weeks: [{ contributionDays: [{ date: today, contributionCount: 0 }] }],
+    };
+  }
+
+  // GitHub's calendar can lag the user's local date around UTC midnight.
+  // Add missing local calendar days as zero-count days; never alter historical counts.
+  while (latestDate < today) {
+    const next = new Date(`${latestDate}T00:00:00.000Z`);
+    next.setUTCDate(next.getUTCDate() + 1);
+    const date = next.toISOString().slice(0, 10);
+    const day = { date, contributionCount: 0 };
+
+    if (next.getUTCDay() === 0 || weeks.length === 0) {
+      weeks.push({ contributionDays: [day] });
+    } else {
+      weeks.at(-1).contributionDays.push(day);
+    }
+
+    latestDate = date;
+  }
+
+  return { ...calendar, weeks };
+}
+
 function buildSmoothPath(points) {
   if (points.length === 0) return "";
   if (points.length === 1) return `M ${points[0].x} ${points[0].y}`;
@@ -114,12 +165,16 @@ function buildSmoothPath(points) {
 }
 
 export function summarizeCalendar(calendar) {
-  const weeks = calendar.weeks || [];
+  const localToday = getDateInTimeZone("Asia/Karachi");
+  const normalizedCalendar = normalizeCalendarToLocalToday(calendar, "Asia/Karachi");
+  const weeks = normalizedCalendar.weeks || [];
   const days = weeks
     .flatMap((week) => week.contributionDays || [])
+    .filter((day) => day.date <= localToday)
     .sort((a, b) => a.date.localeCompare(b.date));
 
-  const lastDay = days.at(-1) || { date: new Date().toISOString().slice(0, 10), contributionCount: 0 };
+  const lastDay = days.find((day) => day.date === localToday) ||
+    { date: localToday, contributionCount: 0 };
   const firstDay = days[0] || lastDay;
   const last7Days = days.slice(-7);
   const last30Days = days.slice(-30);
@@ -136,12 +191,15 @@ export function summarizeCalendar(calendar) {
     }
   }
 
-  const weeklySeries = weeks.map((week) => {
-    const weekDays = week.contributionDays || [];
-    const total = sumCounts(weekDays);
-    const startDate = weekDays[0]?.date || lastDay.date;
-    return { startDate, total };
-  });
+  const weeklySeries = weeks
+    .map((week) => {
+      const weekDays = (week.contributionDays || []).filter((day) => day.date <= localToday);
+      if (weekDays.length === 0) return null;
+      const total = sumCounts(weekDays);
+      const startDate = weekDays[0].date;
+      return { startDate, total };
+    })
+    .filter(Boolean);
 
   return {
     todayCount: lastDay.contributionCount,
