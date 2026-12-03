@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090B10,50:FF7417,100:FF9A32&text=Didar%20Ali&fontColor=FFFFFF&fontSize=62&fontAlignY=36&desc=AI%20%2F%20ML%20%E2%80%A2%20Data%20Engineering%20%E2%80%A2%20Systems&descSize=17&descAlignY=59&animation=fadeIn" width="100%" alt="Didar Ali profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0B0D12,55:1B1F27,100:FF7417&section=header&animation=fadeIn" width="100%" alt="" />
 
 # Didar Ali
 
