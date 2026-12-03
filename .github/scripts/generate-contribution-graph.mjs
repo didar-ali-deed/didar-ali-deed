@@ -4,6 +4,7 @@ import { pathToFileURL } from "node:url";
 const USERNAME = process.env.GITHUB_USERNAME || "didar-ali-deed";
 const OUTPUT_DIR = process.env.OUTPUT_DIR || "dist";
 const TOKEN = process.env.GITHUB_TOKEN;
+const TIME_ZONE = process.env.CONTRIBUTION_TIME_ZONE || "Asia/Karachi";
 
 const GRAPHQL_QUERY = `
   query ($login: String!) {
@@ -92,7 +93,7 @@ function formatMonthYear(isoDate) {
   return `${MONTHS[month - 1]} ${year}`;
 }
 
-function getDateInTimeZone(timeZone = "Asia/Karachi") {
+function getDateInTimeZone(timeZone = TIME_ZONE) {
   const parts = new Intl.DateTimeFormat("en-CA", {
     timeZone,
     year: "numeric",
@@ -104,7 +105,7 @@ function getDateInTimeZone(timeZone = "Asia/Karachi") {
   return `${values.year}-${values.month}-${values.day}`;
 }
 
-function normalizeCalendarToLocalToday(calendar, timeZone = "Asia/Karachi") {
+function normalizeCalendarToLocalToday(calendar, timeZone = TIME_ZONE) {
   const weeks = (calendar.weeks || []).map((week) => ({
     ...week,
     contributionDays: [...(week.contributionDays || [])],
@@ -165,8 +166,10 @@ function buildSmoothPath(points) {
 }
 
 export function summarizeCalendar(calendar) {
-  const localToday = getDateInTimeZone("Asia/Karachi");
-  const normalizedCalendar = normalizeCalendarToLocalToday(calendar, "Asia/Karachi");
+  // All date boundaries and rolling windows use the configured local timezone,
+  // not the GitHub Actions runner timezone (which is UTC by default).
+  const localToday = getDateInTimeZone(TIME_ZONE);
+  const normalizedCalendar = normalizeCalendarToLocalToday(calendar, TIME_ZONE);
   const weeks = normalizedCalendar.weeks || [];
   const days = weeks
     .flatMap((week) => week.contributionDays || [])
