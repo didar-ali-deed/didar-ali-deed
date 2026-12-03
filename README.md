@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1020,48:6D28D9,100:0891B2&text=Didar%20Ali&fontColor=FFFFFF&fontSize=62&fontAlignY=36&desc=AI%20%2F%20ML%20%E2%80%A2%20Data%20Engineering%20%E2%80%A2%20Systems&descSize=17&descAlignY=59&animation=fadeIn" width="100%" alt="Didar Ali profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090B10,50:FF7417,100:FF9A32&text=Didar%20Ali&fontColor=FFFFFF&fontSize=62&fontAlignY=36&desc=AI%20%2F%20ML%20%E2%80%A2%20Data%20Engineering%20%E2%80%A2%20Systems&descSize=17&descAlignY=59&animation=fadeIn" width="100%" alt="Didar Ali profile banner" />
 
 # Didar Ali
 
@@ -9,10 +9,10 @@
 I build practical AI systems, dependable data workflows, and backend services — combining model development, analytics, and systems-level problem solving.
 
 <p>
-  <a href="https://didar-ali.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://didar-ali.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF7417?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/didar-ali-deed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:didarali1129@gmail.com"><img src="https://img.shields.io/badge/Email-DB4437?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/didar-ali-deed?tab=repositories"><img src="https://img.shields.io/badge/Repositories-111827?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://github.com/didar-ali-deed?tab=repositories"><img src="https://img.shields.io/badge/Repositories-20232D?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
 📍 Rawalpindi, Pakistan &nbsp;·&nbsp; Open to opportunities and relocation
@@ -118,7 +118,7 @@ Computer Systems Engineering graduate from **UET Peshawar** (2021–2025), worki
 <div align="center">
 
 <a href="https://github.com/didar-ali-deed">
-  <img height="180" src="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=0B1020&stroke=263248&ring=8B5CF6&fire=22D3EE&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=22D3EE&sideLabels=A5B4FC&dates=94A3B8" alt="GitHub contribution streak" />
+  <img height="180" src="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=0B0D12&stroke=292D36&ring=FF7417&fire=FF9A32&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF8A2A&sideLabels=FFB36B&dates=A1A1AA" alt="GitHub contribution streak" />
 </a>
 
 <br/><br/>
@@ -145,6 +145,6 @@ Computer Systems Engineering graduate from **UET Peshawar** (2021–2025), worki
 
 Machine Learning Engineer · AI Engineer · Python Developer · Data Engineer · Data Analyst · Computer Systems Engineer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=115&color=0:0891B2,100:6D28D9&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=115&color=0:FF9A32,100:FF7417&section=footer" width="100%" alt="" />
 
 </div>
