@@ -5,7 +5,8 @@ on:
     branches:
       - main
   schedule:
-    - cron: "15 6 * * *"
+    # GitHub Actions cron is UTC. 19:15 UTC = 00:15 the next day in Asia/Karachi (PKT).
+    - cron: "15 19 * * *"
   workflow_dispatch:
 
 permissions:
@@ -39,6 +40,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: didar-ali-deed
           OUTPUT_DIR: dist
+          CONTRIBUTION_TIME_ZONE: Asia/Karachi
+          TZ: Asia/Karachi
 
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v4
