@@ -25,20 +25,20 @@ const GRAPHQL_QUERY = `
 
 const THEMES = {
   dark: {
-    bg: "#0D1117",
-    cardBg: "#111827",
-    border: "#1E293B",
-    grid: "#1E293B",
+    bg: "#0B1020",
+    cardBg: "#111A2E",
+    border: "#263248",
+    grid: "#202B40",
     title: "#F8FAFC",
-    muted: "#94A3B8",
-    accentPrimary: "#7C3AED",
-    accentSecondary: "#06B6D4",
-    pillLabel: "#06B6D4",
+    muted: "#9AA9BF",
+    accentPrimary: "#8B5CF6",
+    accentSecondary: "#22D3EE",
+    pillLabel: "#67E8F9",
     pillValue: "#FFFFFF",
-    pointFill: "#0D1117",
-    pointStroke: "#06B6D4",
-    badgeBg: "#1E1B4B",
-    badgeText: "#C4B5FD",
+    pointFill: "#0B1020",
+    pointStroke: "#22D3EE",
+    badgeBg: "#211B46",
+    badgeText: "#DDD6FE",
   },
   light: {
     bg: "#FFFFFF",
@@ -219,12 +219,12 @@ export function renderContributionGraphSvg(calendar, themeName = "dark", usernam
   const stats = summarizeCalendar(calendar);
 
   const width = 880;
-  const height = 320;
+  const height = 352;
   const padX = 32;
   const chartLeft = 58;
   const chartRight = width - 32;
-  const chartTop = 148;
-  const chartBottom = 272;
+  const chartTop = 174;
+  const chartBottom = 306;
   const chartWidth = chartRight - chartLeft;
   const chartHeight = chartBottom - chartTop;
 
@@ -289,11 +289,12 @@ export function renderContributionGraphSvg(calendar, themeName = "dark", usernam
     .map((card, i) => {
       const x = padX + i * (cardWidth + gap);
       return `
-    <g transform="translate(${x.toFixed(1)}, 66)">
-      <rect width="${cardWidth.toFixed(1)}" height="58" rx="8" fill="${t.cardBg}" stroke="${t.border}" stroke-width="1" />
-      <text x="14" y="20" fill="${t.pillLabel}" font-size="10.5" font-weight="700" letter-spacing="0.06em">${escapeXml(card.label)}</text>
-      <text x="14" y="42" fill="${t.pillValue}" font-size="20" font-weight="700">${escapeXml(card.value)}</text>
-      <text x="${(cardWidth - 12).toFixed(1)}" y="41" text-anchor="end" fill="${t.muted}" font-size="10.5">${escapeXml(card.sub)}</text>
+    <g transform="translate(${x.toFixed(1)}, 72)">
+      <rect width="${cardWidth.toFixed(1)}" height="76" rx="12" fill="${t.cardBg}" stroke="${t.border}" stroke-width="1" />
+      <rect x="0" y="0" width="${cardWidth.toFixed(1)}" height="3" rx="1.5" fill="${t.accentPrimary}" />
+      <text x="14" y="23" fill="${t.pillLabel}" font-size="10" font-weight="700" letter-spacing="0.09em">${escapeXml(card.label)}</text>
+      <text x="14" y="49" fill="${t.pillValue}" font-size="22" font-weight="750">${escapeXml(card.value)}</text>
+      <text x="14" y="65" fill="${t.muted}" font-size="10.5">${escapeXml(card.sub)}</text>
     </g>`;
     })
     .join("");
@@ -324,8 +325,8 @@ export function renderContributionGraphSvg(calendar, themeName = "dark", usernam
       <stop offset="100%" stop-color="${t.accentSecondary}" />
     </linearGradient>
     <linearGradient id="${areaGradId}" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="${t.accentPrimary}" stop-opacity="0.34" />
-      <stop offset="55%" stop-color="${t.accentSecondary}" stop-opacity="0.14" />
+      <stop offset="0%" stop-color="${t.accentPrimary}" stop-opacity="0.30" />
+      <stop offset="55%" stop-color="${t.accentSecondary}" stop-opacity="0.12" />
       <stop offset="100%" stop-color="${t.accentSecondary}" stop-opacity="0.0" />
     </linearGradient>
     <clipPath id="${clipId}">
@@ -339,11 +340,12 @@ export function renderContributionGraphSvg(calendar, themeName = "dark", usernam
 
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="${t.bg}" stroke="${t.border}" />
 
-  <text x="${padX}" y="35" fill="${t.title}" font-size="17" font-weight="700">Contribution Graph · Weekly Activity</text>
-  <text x="${padX}" y="52" fill="${t.muted}" font-size="12">@${escapeXml(username)} · ${escapeXml(stats.dateRange)}</text>
+  <text x="${padX}" y="34" fill="${t.title}" font-size="18" font-weight="750" letter-spacing="-0.02em">Contribution activity</text>
+  <text x="${padX}" y="53" fill="${t.muted}" font-size="11.5">@${escapeXml(username)}  /  ${escapeXml(stats.dateRange)}</text>
 
-  <rect x="${width - padX - 102}" y="22" width="102" height="24" rx="12" fill="${t.badgeBg}" />
-  <text x="${width - padX - 51}" y="38" text-anchor="middle" fill="${t.badgeText}" font-size="11" font-weight="600">Updated daily</text>
+  <rect x="${width - padX - 116}" y="22" width="116" height="25" rx="12.5" fill="${t.badgeBg}" stroke="${t.border}" />
+  <circle cx="${width - padX - 101}" cy="34.5" r="3" fill="${t.accentSecondary}" />
+  <text x="${width - padX - 90}" y="38" fill="${t.badgeText}" font-size="10" font-weight="700" letter-spacing="0.04em">AUTO-UPDATED</text>
 
   ${statCardsMarkup}
 
@@ -352,7 +354,7 @@ export function renderContributionGraphSvg(calendar, themeName = "dark", usernam
 
   <g clip-path="url(#${clipId})">
     <path d="${areaPath}" fill="url(#${areaGradId})" />
-    <path d="${linePath}" fill="none" stroke="url(#${gradId})" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="${linePath}" fill="none" stroke="url(#${gradId})" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
   </g>
 
   ${
