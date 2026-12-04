@@ -23,48 +23,82 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Keep only Pie Chart and Spider Web
+      - name: Remove 3D bar plane and keep only Pie Chart and Spider Web
         run: |
           python3 - << 'EOF'
-          import glob, re
+          import glob, re, xml.etree.ElementTree as ET
+
+          SVG_NS = "http://www.w3.org/2000/svg"
+          ET.register_namespace("", SVG_NS)
+
+          def strip_ns(tag):
+              return tag.split("}", 1)[-1] if "}" in tag else tag
+
+          def extract_numbers(elem):
+              nums = []
+              for attr in ("x", "y", "x1", "y1", "x2", "y2", "cx", "cy", "points", "d"):
+                  val = elem.attrib.get(attr, "")
+                  for m in re.findall(r"[-+]?\d*\.?\d+", val):
+                      nums.append(float(m))
+              return nums
+
+          def is_3d_plane_element(elem):
+              tag = strip_ns(elem.tag)
+              # Radar (spider web) uses <polygon> with points around (x ~ 760..1150, y ~ 40..360)
+              # Pie chart uses <path> with arc commands ('A') around (x ~ 40..320, y ~ 420..720)
+              if tag == "polygon":
+                  pts = [float(x) for x in re.findall(r"[-+]?\d*\.?\d+", elem.attrib.get("points", ""))]
+                  if len(pts) >= 6:
+                      xs = pts[0::2]
+                      ys = pts[1::2]
+                      # Spider web is compact (~300px wide) and on the right; 3D tiles are small (~20-40px)
+                      if (max(xs) - min(xs)) < 80 and (max(ys) - min(ys)) < 80:
+                          return True
+                  return False
+
+              if tag == "path":
+                  d = elem.attrib.get("d", "")
+                  # Pie slices contain SVG arc 'A' or 'a' commands; 3D bar faces use straight lines/z
+                  if "A" in d or "a" in d:
+                      return False
+                  nums = [float(x) for x in re.findall(r"[-+]?\d*\.?\d+", d)]
+                  if not nums:
+                      return False
+                  xs = nums[0::2] if len(nums) >= 2 else nums
+                  # 3D bar faces sit along the diagonal strip across the middle/bottom of the canvas
+                  if any(250 <= x <= 950 for x in xs):
+                      return True
+                  return False
+
+              if tag == "line":
+                  # Keep radar axis lines; remove grid lines inside the 3D plane
+                  nums = extract_numbers(elem)
+                  if len(nums) >= 4:
+                      x1, y1, x2, y2 = nums[0], nums[1], nums[2], nums[3]
+                      if min(x1, x2) < 700 and max(y1, y2) > 350:
+                          return True
+                  return False
+
+              return False
+
+          def prune(parent):
+              for child in list(parent):
+                  if is_3d_plane_element(child):
+                      parent.remove(child)
+                  else:
+                      prune(child)
 
           for path in glob.glob("profile-3d-contrib/*.svg"):
-              with open(path, "r", encoding="utf-8") as f:
-                  svg = f.read()
+              tree = ET.parse(path)
+              root = tree.getroot()
+              prune(root)
 
-              # Remove the diagonal 3D contribution plane group (contains 3D isometric bars)
-              svg = re.sub(
-                  r'<g[^>]*>\s*(?:<g[^>]*>\s*)*<path[^>]*d="M\s*[\d.-]+\s+[\d.-]+\s+l\s*[\d.-]+\s+[\d.-]+\s+l\s*[\d.-]+\s+[\d.-]+\s+l\s*[\d.-]+\s+[\d.-]+\s+z"[\s\S]*?</g>\s*</g>',
-                  '',
-                  svg,
-                  count=1
-              )
+              # Remove date label text if present
+              for elem in list(root.iter()):
+                  if strip_ns(elem.tag) == "text" and elem.text and "/" in elem.text and "-" in elem.text:
+                      elem.text = ""
 
-              # Remove the top-right date range label (e.g. 2025-11-30 / 2026-12-04)
-              svg = re.sub(r'<text[^>]*>\d{4}-\d{2}-\d{2}\s*/\s*\d{4}-\d{2}-\d{2}</text>', '', svg)
-
-              # Shift the Pie Chart (bottom-left) and Spider Web (top-right) into a clean side-by-side row
-              # Original pie chart is around y=420, x=40; radar chart is around x=760, y=40
-              svg = svg.replace('viewBox="0 0 1280 850"', 'viewBox="0 0 1280 340"')
-              svg = re.sub(
-                  r'transform="translate\(\s*40\s*,\s*420\s*\)"',
-                  'transform="translate(140, 20)"',
-                  svg
-              )
-              svg = re.sub(
-                  r'transform="translate\(\s*760\s*,\s*40\s*\)"',
-                  'transform="translate(720, 10)"',
-                  svg
-              )
-              # Move bottom summary stats (contributions, stars, forks) to center bottom
-              svg = re.sub(
-                  r'transform="translate\(\s*320\s*,\s*760\s*\)"',
-                  'transform="translate(420, 295)"',
-                  svg
-              )
-
-              with open(path, "w", encoding="utf-8") as f:
-                  f.write(svg)
+              tree.write(path, encoding="utf-8", xml_declaration=True)
           EOF
 
       - name: Commit generated files
@@ -73,7 +107,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update pie and radar contribution charts"
+            git commit -m "chore: remove 3D contribution plane"
             git pull --rebase origin main
             git push
           fi
