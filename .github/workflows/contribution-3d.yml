@@ -161,12 +161,12 @@ jobs:
               body = "\n".join(pie_parts + legend_parts + radar_parts)
               body = body.replace("TEXT_COLOR", text_color).replace("GRID_COLOR", grid_color)
               return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 350" width="1120" height="350">
-  <rect width="1120" height="350" rx="12" fill="{bg}"/>
-  <text x="210" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="{title_color}">Languages by Code Size</text>
-  <text x="860" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="{title_color}">Contribution Radar</text>
-  {body}
-</svg>
-"""
+          <rect width="1120" height="350" rx="12" fill="{bg}"/>
+          <text x="210" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="{title_color}">Languages by Code Size</text>
+          <text x="860" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="{title_color}">Contribution Radar</text>
+          {body}
+          </svg>
+          """
 
           os.makedirs("profile-3d-contrib", exist_ok=True)
           with open("profile-3d-contrib/profile-analytics.svg", "w", encoding="utf-8") as f:
