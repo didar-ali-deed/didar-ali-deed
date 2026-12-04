@@ -2,7 +2,7 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    # 19:05 UTC = 00:05 Asia/Karachi (UTC+5)
+    # 19:05 UTC = 00:05 Asia/Karachi (UTC+5, no daylight saving)
     - cron: "5 19 * * *"
   workflow_dispatch:
   push:
@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=E8590C&color_dots=#ebedf0,#ffd8b8,#ffa968,#ff7417,#c44700
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=FF7417&color_dots=#161b22,#4a2208,#8c3b08,#d95b0d,#ff7417
+            dist/github-contribution-grid-snake.svg?color_snake=E8590C&color_dots=%23ebedf0,%23ffd8b8,%23ffa968,%23ff7417,%23c44700
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=FF7417&color_dots=%23161b22,%234a2208,%238c3b08,%23d95b0d,%23ff7417
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
