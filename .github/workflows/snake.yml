@@ -1,13 +1,12 @@
 name: Generate contribution snake
 
 on:
-  push:
-    branches:
-      - main
   schedule:
-    # GitHub Actions cron is UTC. 19:15 UTC = 00:15 the next day in Asia/Karachi (PKT).
-    - cron: "15 19 * * *"
+    # 19:05 UTC = 00:05 Asia/Karachi (UTC+5, no daylight saving)
+    - cron: "5 19 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: write
@@ -15,36 +14,16 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
-
+    timeout-minutes: 10
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: Platane/snk/svg-only@v3
         with:
-          node-version: "22"
-
-      - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: didar-ali-deed
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Generate contribution graph
-        run: node .github/scripts/generate-contribution-graph.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USERNAME: didar-ali-deed
-          OUTPUT_DIR: dist
-          CONTRIBUTION_TIME_ZONE: Asia/Karachi
-          TZ: Asia/Karachi
-
-      - name: Publish generated SVGs
-        uses: crazy-max/ghaction-github-pages@v4
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
