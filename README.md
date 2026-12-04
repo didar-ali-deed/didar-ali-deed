@@ -6,18 +6,18 @@
 </a>
 
 <p>
-  <strong>Applied AI, dependable data pipelines, and production-minded backend services.</strong>[cite: 1]
+  <strong>Applied AI, dependable data pipelines, and production-minded backend services.</strong>
   <br>
-  <sub>Rawalpindi, Pakistan · B.Sc. Computer Systems Engineering (UET Peshawar) · Open to opportunities & relocation</sub>[cite: 1]
+  <sub>Rawalpindi, Pakistan · B.Sc. Computer Systems Engineering (UET Peshawar) · Open to opportunities & relocation</sub>
 </p>
 
 <!-- Social & Portfolio Badges -->
 <p>
-  <a href="https://didar-ali.vercel.app"><img src="https://img.shields.io/badge/Portfolio-didar--ali.vercel.app-FF7417?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>[cite: 1]
-  <a href="https://www.linkedin.com/in/didar-ali-deed"><img src="https://img.shields.io/badge/LinkedIn-didar--ali--deed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>[cite: 1]
-  <a href="mailto:didarali1129@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>[cite: 1]
-  <a href="https://orcid.org/0009-0002-0721-5306"><img src="https://img.shields.io/badge/ORCID-0009--0002--0721--5306-A6CE39?style=for-the-badge&logo=orcid&logoColor=black" alt="ORCID"></a>[cite: 1]
-  <a href="https://hub.docker.com/r/didarali/car-evaluation-api"><img src="https://img.shields.io/badge/Docker_Hub-didarali-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub"></a>[cite: 1]
+  <a href="https://didar-ali.vercel.app"><img src="https://img.shields.io/badge/Portfolio-didar--ali.vercel.app-FF7417?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/didar-ali-deed"><img src="https://img.shields.io/badge/LinkedIn-didar--ali--deed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:didarali1129@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://orcid.org/0009-0002-0721-5306"><img src="https://img.shields.io/badge/ORCID-0009--0002--0721--5306-A6CE39?style=for-the-badge&logo=orcid&logoColor=black" alt="ORCID"></a>
+  <a href="https://hub.docker.com/r/didarali/car-evaluation-api"><img src="https://img.shields.io/badge/Docker_Hub-didarali-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Hub"></a>
 </p>
 
 </div>
@@ -112,16 +112,7 @@ Computer Systems Engineering graduate (**UET Peshawar, 2021–2025**) building *
   </picture>
 </p>
 
-<!-- Row 2: 31-Day Contribution Activity Line Graph (Render Mirror) -->
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.onrender.com/graph?username=didar-ali-deed&bg_color=0D1117&color=9198A1&line=FF7417&point=F0F6FC&area=true&area_color=FF7417&hide_border=true&custom_title=Contribution%20Activity%20(Last%2030%20Days)">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.onrender.com/graph?username=didar-ali-deed&bg_color=FFFFFF&color=59636E&line=E8590C&point=1F2328&area=true&area_color=FF7417&hide_border=true&custom_title=Contribution%20Activity%20(Last%2030%20Days)">
-    <img src="https://github-readme-activity-graph.onrender.com/graph?username=didar-ali-deed&bg_color=FFFFFF&color=59636E&line=E8590C&point=1F2328&area=true&area_color=FF7417&hide_border=true&custom_title=Contribution%20Activity%20(Last%2030%20Days)" alt="Contribution Activity Graph" />
-  </picture>
-</p>
-
-<!-- Row 3: 3D Isometric Contribution Calendar -->
+<!-- Row 2: 3D Isometric Contribution Calendar, Language Donut & Commit Radar -->
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
@@ -130,7 +121,7 @@ Computer Systems Engineering graduate (**UET Peshawar, 2021–2025**) building *
   </picture>
 </p>
 
-<!-- Row 4: Custom Orange Contribution Snake -->
+<!-- Row 3: Custom Orange Contribution Snake -->
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake-dark.svg">
@@ -153,5 +144,5 @@ Computer Systems Engineering graduate (**UET Peshawar, 2021–2025**) building *
   <br>
   <strong>Open to:</strong> Machine Learning Engineer · AI Engineer · Python Developer · Data Engineer · Data Analyst[cite: 1]
   <br><br>
-  <a href="https://didar-ali.vercel.app"><img src="https://img.shields.io/badge/Explore_Full_Portfolio-didar--ali.vercel.app-FF7417?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>[cite: 1]
+  <a href="https://didar-ali.vercel.app"><img src="https://img.shields.io/badge/Explore_Full_Portfolio-didar--ali.vercel.app-FF7417?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 </div>
