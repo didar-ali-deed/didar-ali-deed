@@ -23,13 +23,57 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Keep only Pie Chart and Spider Web
+        run: |
+          python3 - << 'EOF'
+          import glob, re
+
+          for path in glob.glob("profile-3d-contrib/*.svg"):
+              with open(path, "r", encoding="utf-8") as f:
+                  svg = f.read()
+
+              # Remove the diagonal 3D contribution plane group (contains 3D isometric bars)
+              svg = re.sub(
+                  r'<g[^>]*>\s*(?:<g[^>]*>\s*)*<path[^>]*d="M\s*[\d.-]+\s+[\d.-]+\s+l\s*[\d.-]+\s+[\d.-]+\s+l\s*[\d.-]+\s+[\d.-]+\s+l\s*[\d.-]+\s+[\d.-]+\s+z"[\s\S]*?</g>\s*</g>',
+                  '',
+                  svg,
+                  count=1
+              )
+
+              # Remove the top-right date range label (e.g. 2025-11-30 / 2026-12-04)
+              svg = re.sub(r'<text[^>]*>\d{4}-\d{2}-\d{2}\s*/\s*\d{4}-\d{2}-\d{2}</text>', '', svg)
+
+              # Shift the Pie Chart (bottom-left) and Spider Web (top-right) into a clean side-by-side row
+              # Original pie chart is around y=420, x=40; radar chart is around x=760, y=40
+              svg = svg.replace('viewBox="0 0 1280 850"', 'viewBox="0 0 1280 340"')
+              svg = re.sub(
+                  r'transform="translate\(\s*40\s*,\s*420\s*\)"',
+                  'transform="translate(140, 20)"',
+                  svg
+              )
+              svg = re.sub(
+                  r'transform="translate\(\s*760\s*,\s*40\s*\)"',
+                  'transform="translate(720, 10)"',
+                  svg
+              )
+              # Move bottom summary stats (contributions, stars, forks) to center bottom
+              svg = re.sub(
+                  r'transform="translate\(\s*320\s*,\s*760\s*\)"',
+                  'transform="translate(420, 295)"',
+                  svg
+              )
+
+              with open(path, "w", encoding="utf-8") as f:
+                  f.write(svg)
+          EOF
+
       - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update 3D contribution graph"
+            git commit -m "chore: update pie and radar contribution charts"
             git pull --rebase origin main
             git push
           fi
