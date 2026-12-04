@@ -1,4 +1,4 @@
-name: Generate 3D Contribution Graph
+name: Generate Contribution Charts
 
 on:
   schedule:
@@ -18,87 +18,162 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+      - name: Generate Pie Chart and Spider Web SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-
-      - name: Remove 3D bar plane and keep only Pie Chart and Spider Web
         run: |
           python3 - << 'EOF'
-          import glob, re, xml.etree.ElementTree as ET
+          import json, math, os, urllib.request
 
-          SVG_NS = "http://www.w3.org/2000/svg"
-          ET.register_namespace("", SVG_NS)
+          token = os.environ["GITHUB_TOKEN"]
+          user = os.environ["USERNAME"]
 
-          def strip_ns(tag):
-              return tag.split("}", 1)[-1] if "}" in tag else tag
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+                totalCount
+                nodes {
+                  languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+                    edges {
+                      size
+                      node { name }
+                    }
+                  }
+                }
+              }
+              contributionsCollection {
+                totalCommitContributions
+                totalIssueContributions
+                totalPullRequestContributions
+                totalPullRequestReviewContributions
+              }
+            }
+          }
+          """
 
-          def extract_numbers(elem):
-              nums = []
-              for attr in ("x", "y", "x1", "y1", "x2", "y2", "cx", "cy", "points", "d"):
-                  val = elem.attrib.get(attr, "")
-                  for m in re.findall(r"[-+]?\d*\.?\d+", val):
-                      nums.append(float(m))
-              return nums
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"login": user}}).encode("utf-8"),
+              headers={
+                  "Authorization": f"bearer {token}",
+                  "Content-Type": "application/json",
+                  "User-Agent": "github-profile-chart-generator",
+              },
+          )
+          with urllib.request.urlopen(req, timeout=30) as resp:
+              data = json.loads(resp.read().decode("utf-8"))["data"]["user"]
 
-          def is_3d_plane_element(elem):
-              tag = strip_ns(elem.tag)
-              # Radar (spider web) uses <polygon> with points around (x ~ 760..1150, y ~ 40..360)
-              # Pie chart uses <path> with arc commands ('A') around (x ~ 40..320, y ~ 420..720)
-              if tag == "polygon":
-                  pts = [float(x) for x in re.findall(r"[-+]?\d*\.?\d+", elem.attrib.get("points", ""))]
-                  if len(pts) >= 6:
-                      xs = pts[0::2]
-                      ys = pts[1::2]
-                      # Spider web is compact (~300px wide) and on the right; 3D tiles are small (~20-40px)
-                      if (max(xs) - min(xs)) < 80 and (max(ys) - min(ys)) < 80:
-                          return True
-                  return False
+          lang_totals = {}
+          for repo in data["repositories"]["nodes"]:
+              for edge in repo["languages"]["edges"]:
+                  name = edge["node"]["name"]
+                  lang_totals[name] = lang_totals.get(name, 0) + edge["size"]
 
-              if tag == "path":
-                  d = elem.attrib.get("d", "")
-                  # Pie slices contain SVG arc 'A' or 'a' commands; 3D bar faces use straight lines/z
-                  if "A" in d or "a" in d:
-                      return False
-                  nums = [float(x) for x in re.findall(r"[-+]?\d*\.?\d+", d)]
-                  if not nums:
-                      return False
-                  xs = nums[0::2] if len(nums) >= 2 else nums
-                  # 3D bar faces sit along the diagonal strip across the middle/bottom of the canvas
-                  if any(250 <= x <= 950 for x in xs):
-                      return True
-                  return False
+          sorted_langs = sorted(lang_totals.items(), key=lambda x: x[1], reverse=True)
+          top_langs = sorted_langs[:5]
+          other_size = sum(v for _, v in sorted_langs[5:])
+          if other_size > 0:
+              top_langs.append(("Other", other_size))
 
-              if tag == "line":
-                  # Keep radar axis lines; remove grid lines inside the 3D plane
-                  nums = extract_numbers(elem)
-                  if len(nums) >= 4:
-                      x1, y1, x2, y2 = nums[0], nums[1], nums[2], nums[3]
-                      if min(x1, x2) < 700 and max(y1, y2) > 350:
-                          return True
-                  return False
+          total_bytes = sum(v for _, v in top_langs) or 1
+          palette = ["#E8590C", "#2563EB", "#F59E0B", "#10B981", "#8B5CF6", "#64748B"]
 
-              return False
+          # Build Donut / Pie Chart SVG fragments centered at (210, 175), r=95, inner=48
+          cx, cy, r_outer, r_inner = 210.0, 175.0, 95.0, 48.0
+          angle = -math.pi / 2
+          pie_parts = []
+          legend_parts = []
 
-          def prune(parent):
-              for child in list(parent):
-                  if is_3d_plane_element(child):
-                      parent.remove(child)
-                  else:
-                      prune(child)
+          for idx, (lang, size) in enumerate(top_langs):
+              frac = size / total_bytes
+              sweep = frac * 2 * math.pi
+              end_angle = angle + sweep
+              large_arc = 1 if sweep > math.pi else 0
 
-          for path in glob.glob("profile-3d-contrib/*.svg"):
-              tree = ET.parse(path)
-              root = tree.getroot()
-              prune(root)
+              x1_o, y1_o = cx + r_outer * math.cos(angle), cy + r_outer * math.sin(angle)
+              x2_o, y2_o = cx + r_outer * math.cos(end_angle), cy + r_outer * math.sin(end_angle)
+              x1_i, y1_i = cx + r_inner * math.cos(end_angle), cy + r_inner * math.sin(end_angle)
+              x2_i, y2_i = cx + r_inner * math.cos(angle), cy + r_inner * math.sin(angle)
 
-              # Remove date label text if present
-              for elem in list(root.iter()):
-                  if strip_ns(elem.tag) == "text" and elem.text and "/" in elem.text and "-" in elem.text:
-                      elem.text = ""
+              color = palette[idx % len(palette)]
+              d = (
+                  f"M {x1_o:.2f} {y1_o:.2f} "
+                  f"A {r_outer} {r_outer} 0 {large_arc} 1 {x2_o:.2f} {y2_o:.2f} "
+                  f"L {x1_i:.2f} {y1_i:.2f} "
+                  f"A {r_inner} {r_inner} 0 {large_arc} 0 {x2_i:.2f} {y2_i:.2f} Z"
+              )
+              pie_parts.append(f'<path d="{d}" fill="{color}" stroke="#FFFFFF" stroke-width="1.5"/>')
 
-              tree.write(path, encoding="utf-8", xml_declaration=True)
+              ly = 75 + idx * 32
+              pct = frac * 100
+              legend_parts.append(
+                  f'<rect x="335" y="{ly - 11}" width="14" height="14" rx="3" fill="{color}"/>'
+                  f'<text x="357" y="{ly}" font-size="13" font-family="system-ui, sans-serif" fill="TEXT_COLOR">{lang} ({pct:.1f}%)</text>'
+              )
+              angle = end_angle
+
+          # Build Spider Web (Radar Chart) centered at (860, 180), max_r=110
+          ccx, ccy, max_r = 860.0, 180.0, 110.0
+          cc = data["contributionsCollection"]
+          metrics = [
+              ("Commits", cc["totalCommitContributions"]),
+              ("Issues", cc["totalIssueContributions"]),
+              ("Pull Requests", cc["totalPullRequestContributions"]),
+              ("Reviews", cc["totalPullRequestReviewContributions"]),
+              ("Repos", data["repositories"]["totalCount"]),
+          ]
+          n = len(metrics)
+          max_val = max([m[1] for m in metrics] + [1])
+
+          radar_parts = []
+          for ring in range(1, 5):
+              rr = max_r * (ring / 4.0)
+              pts = []
+              for i in range(n):
+                  a = -math.pi / 2 + i * (2 * math.pi / n)
+                  pts.append(f"{ccx + rr * math.cos(a):.1f},{ccy + rr * math.sin(a):.1f}")
+              radar_parts.append(f'<polygon points="{" ".join(pts)}" fill="none" stroke="GRID_COLOR" stroke-width="1"/>')
+
+          val_pts = []
+          for i, (label, val) in enumerate(metrics):
+              a = -math.pi / 2 + i * (2 * math.pi / n)
+              ax, ay = ccx + max_r * math.cos(a), ccy + max_r * math.sin(a)
+              radar_parts.append(f'<line x1="{ccx}" y1="{ccy}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="GRID_COLOR" stroke-width="1"/>')
+
+              ratio = max(0.12, val / max_val)
+              vx, vy = ccx + (max_r * ratio) * math.cos(a), ccy + (max_r * ratio) * math.sin(a)
+              val_pts.append(f"{vx:.1f},{vy:.1f}")
+
+              lx = ccx + (max_r + 24) * math.cos(a)
+              ly = ccy + (max_r + 18) * math.sin(a)
+              anchor = "middle" if abs(math.cos(a)) < 0.2 else ("start" if math.cos(a) > 0 else "end")
+              radar_parts.append(
+                  f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="{anchor}" font-size="12" font-family="system-ui, sans-serif" fill="TEXT_COLOR">{label}: {val}</text>'
+              )
+
+          radar_parts.append(
+              f'<polygon points="{" ".join(val_pts)}" fill="#FF7417" fill-opacity="0.28" stroke="#FF7417" stroke-width="2.5"/>'
+          )
+
+          def render_svg(bg, text_color, grid_color, title_color):
+              body = "\n".join(pie_parts + legend_parts + radar_parts)
+              body = body.replace("TEXT_COLOR", text_color).replace("GRID_COLOR", grid_color)
+              return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 350" width="1120" height="350">
+  <rect width="1120" height="350" rx="12" fill="{bg}"/>
+  <text x="210" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="{title_color}">Languages by Code Size</text>
+  <text x="860" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="{title_color}">Contribution Radar</text>
+  {body}
+</svg>
+"""
+
+          os.makedirs("profile-3d-contrib", exist_ok=True)
+          with open("profile-3d-contrib/profile-season-animate.svg", "w", encoding="utf-8") as f:
+              f.write(render_svg("#FFFFFF", "#1F2328", "#D0D7DE", "#E8590C"))
+
+          with open("profile-3d-contrib/profile-night-rainbow.svg", "w", encoding="utf-8") as f:
+              f.write(render_svg("#0D1117", "#F0F6FC", "#30363D", "#FF7417"))
           EOF
 
       - name: Commit generated files
@@ -107,7 +182,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib
           if ! git diff --cached --quiet; then
-            git commit -m "chore: remove 3D contribution plane"
+            git commit -m "chore: generate language pie chart and contribution radar"
             git pull --rebase origin main
             git push
           fi
