@@ -169,10 +169,10 @@ jobs:
 """
 
           os.makedirs("profile-3d-contrib", exist_ok=True)
-          with open("profile-3d-contrib/profile-season-animate.svg", "w", encoding="utf-8") as f:
+          with open("profile-3d-contrib/profile-analytics.svg", "w", encoding="utf-8") as f:
               f.write(render_svg("#FFFFFF", "#1F2328", "#D0D7DE", "#E8590C"))
 
-          with open("profile-3d-contrib/profile-night-rainbow.svg", "w", encoding="utf-8") as f:
+          with open("profile-3d-contrib/profile-analytics-dark.svg", "w", encoding="utf-8") as f:
               f.write(render_svg("#0D1117", "#F0F6FC", "#30363D", "#FF7417"))
           EOF
 

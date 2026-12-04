@@ -26,64 +26,64 @@
 
 ### About & Engineering Focus
 
-Computer Systems Engineering graduate (**UET Peshawar, 2021–2025**) building **measurable, reproducible, and production-ready** systems across ML, data engineering, and low-level Linux environments[cite: 1].
+Computer Systems Engineering graduate (**UET Peshawar, 2021–2025**) building **measurable, reproducible, and production-ready** systems across ML, data engineering, and low-level Linux environments.
 
 | Domain                    | Core Focus                                                                                                       |
 | :------------------------ | :--------------------------------------------------------------------------------------------------------------- |
-| **AI & Machine Learning** | NLP, speech emotion recognition, computer vision, OCR/MRZ extraction, model evaluation, FastAPI serving[cite: 1] |
-| **Data Engineering & BI** | Python & SQL ETL pipelines, schema design, data quarantine/validation, star schemas, Power BI & DAX[cite: 1]     |
-| **Backend & Systems**     | Async FastAPI microservices, PostgreSQL, Redis, Docker, C/C++ on Linux, POSIX, `/proc` filesystem[cite: 1]       |
+| **AI & Machine Learning** | NLP, speech emotion recognition, computer vision, OCR/MRZ extraction, model evaluation, FastAPI serving |
+| **Data Engineering & BI** | Python & SQL ETL pipelines, schema design, data quarantine/validation, star schemas, Power BI & DAX     |
+| **Backend & Systems**     | Async FastAPI microservices, PostgreSQL, Redis, Docker, C/C++ on Linux, POSIX, `/proc` filesystem       |
 
 #### Key Benchmarks & Scale
 
 |                     `79.01%`                      |                      `93.66%`                       |                       `0.98`                        |                  `18.1M`                  |                        `1.5M+`                         |
 | :-----------------------------------------------: | :-------------------------------------------------: | :-------------------------------------------------: | :---------------------------------------: | :----------------------------------------------------: |
-| Speech Emotion Acc.<br>*(Peer-Reviewed)*[cite: 1] | BERT Sentiment Acc.<br>*(FastAPI + React)*[cite: 1] | Car Eval Weighted F1<br>*(Dockerized API)*[cite: 1] | CFPB Complaints<br>*(SQL + NLP)*[cite: 1] | Payroll & Retail Rows<br>*(ETL & Quarantine)*[cite: 1] |
+| Speech Emotion Acc.<br>*(Peer-Reviewed)* | BERT Sentiment Acc.<br>*(FastAPI + React)* | Car Eval Weighted F1<br>*(Dockerized API)* | CFPB Complaints<br>*(SQL + NLP)* | Payroll & Retail Rows<br>*(ETL & Quarantine)* |
 
 ---
 
 ### Experience
 
-**Artificial Intelligence Engineer I** · *Xflow Research Inc., Islamabad* (`Feb 2026 – May 2026`)[cite: 1]
-- Engineered face-recognition and anti-spoofing modules for remote KYC identity verification[cite: 1].
-- Built automated OCR pipelines to extract and validate structured fields from national ID cards and passports[cite: 1].
-- Integrated NFC e-passport chip reading with OCR and MRZ cross-validation in multi-stage verification workflows[cite: 1].
+**Artificial Intelligence Engineer I** · *Xflow Research Inc., Islamabad* (`Feb 2026 – May 2026`)
+- Engineered face-recognition and anti-spoofing modules for remote KYC identity verification.
+- Built automated OCR pipelines to extract and validate structured fields from national ID cards and passports.
+- Integrated NFC e-passport chip reading with OCR and MRZ cross-validation in multi-stage verification workflows.
 
 ---
 
 ### Selected Projects
 
-> Explore live demos, architecture notes, and case studies on my portfolio: **[didar-ali.vercel.app](https://didar-ali.vercel.app)**[cite: 1]
+> Explore live demos, architecture notes, and case studies on my portfolio: **[didar-ali.vercel.app](https://didar-ali.vercel.app)**
 
 #### Machine Learning & AI
 
 | Project                                                                                               | Highlights                                                                                                                           | Stack                                                    |
 | :---------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------- |
-| [**Identity Verification System**](https://github.com/didar-ali-deed/Identity-Verification-System)    | 10-stage KYC pipeline with MRZ/visual extraction, liveness checks, weighted risk scoring, audit logs & admin UI[cite: 1].            | `FastAPI` `PostgreSQL` `Redis` `Docker` `React`[cite: 1] |
-| [**Vocal Sentiments**](https://github.com/didar-ali-deed/Vocal-Sentiment-SER)                         | Fine-tuned Wav2Vec2 on RAVDESS & TESS (**79.01% accuracy**); published in *VFAST Transactions on Software Engineering*[cite: 1].     | `PyTorch` `Transformers` `Librosa`[cite: 1]              |
-| [**BERT Sentiment Analysis**](https://github.com/didar-ali-deed/sentiment-analysis-bert-fastapi-imdb) | IMDb sentiment classifier (**93.66% accuracy**) served via async FastAPI with a React interface[cite: 1].                            | `BERT` `FastAPI` `React`[cite: 1]                        |
-| [**Car Evaluation API**](https://hub.docker.com/r/didarali/car-evaluation-api)                        | Containerized ML API on Docker Hub with `/predict`, `/metrics`, `/docs`, and single-page UI (**0.98 acc / 0.96 macro F1**)[cite: 1]. | `FastAPI` `scikit-learn` `Docker`[cite: 1]               |
-| [**Free Coder**](https://github.com/didar-ali-deed/free-coder)                                        | Agentic AI coding assistant featuring tool execution and granular permission controls[cite: 1].                                      | `Python` `LiteLLM` `Agents`[cite: 1]                     |
-| [**Churn ML with SHAP**](https://github.com/didar-ali-deed/customer-churn-prediction-ml)              | Leakage-aware churn pipeline with cost-sensitive thresholding and SHAP feature explainability[cite: 1].                              | `XGBoost` `SHAP` `scikit-learn`[cite: 1]                 |
+| [**Identity Verification System**](https://github.com/didar-ali-deed/Identity-Verification-System)    | 10-stage KYC pipeline with MRZ/visual extraction, liveness checks, weighted risk scoring, audit logs & admin UI.            | `FastAPI` `PostgreSQL` `Redis` `Docker` `React` |
+| [**Vocal Sentiments**](https://github.com/didar-ali-deed/Vocal-Sentiment-SER)                         | Fine-tuned Wav2Vec2 on RAVDESS & TESS (**79.01% accuracy**); published in *VFAST Transactions on Software Engineering*.     | `PyTorch` `Transformers` `Librosa`              |
+| [**BERT Sentiment Analysis**](https://github.com/didar-ali-deed/sentiment-analysis-bert-fastapi-imdb) | IMDb sentiment classifier (**93.66% accuracy**) served via async FastAPI with a React interface.                            | `BERT` `FastAPI` `React`                        |
+| [**Car Evaluation API**](https://hub.docker.com/r/didarali/car-evaluation-api)                        | Containerized ML API on Docker Hub with `/predict`, `/metrics`, `/docs`, and single-page UI (**0.98 acc / 0.96 macro F1**). | `FastAPI` `scikit-learn` `Docker`               |
+| [**Free Coder**](https://github.com/didar-ali-deed/free-coder)                                        | Agentic AI coding assistant featuring tool execution and granular permission controls.                                      | `Python` `LiteLLM` `Agents`                     |
+| [**Churn ML with SHAP**](https://github.com/didar-ali-deed/customer-churn-prediction-ml)              | Leakage-aware churn pipeline with cost-sensitive thresholding and SHAP feature explainability.                              | `XGBoost` `SHAP` `scikit-learn`                 |
 
 #### Data Engineering & Analytics
 
 | Project                                                                                              | Highlights                                                                                                                      | Stack                                  |
 | :--------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------- |
-| [**UCI Retail Observatory**](https://github.com/didar-ali-deed/advanced-data-analytics-ml-pipeline)  | 25-stage pipeline across **1M+ rows** with bad-row quarantine, RFM segmentation, and forecasting (**8.1% lower MAE**)[cite: 1]. | `Python` `SQL` `Power BI`[cite: 1]     |
-| [**CFPB Complaint Intelligence**](https://github.com/didar-ali-deed/customer-complaint-intelligence) | Large-scale NLP topic modeling and executive BI reporting across **18.1M consumer complaints**[cite: 1].                        | `SQL` `NLP` `Power BI`[cite: 1]        |
-| [**CFPB ETL & Star Schema**](https://github.com/didar-ali-deed/cfpb-consumer-complaint-analysis)     | Reproducible ETL pipeline into a normalized SQLite star schema with automated data-quality reports[cite: 1].                    | `Python` `SQLite` `ETL`[cite: 1]       |
-| [**HR Payroll Raw Data Lab**](https://github.com/didar-ali-deed/hr-payroll-raw-data-lab)             | Multi-table synthetic HR benchmark (**1.5M payroll rows**) engineered with realistic anomalies for data cleaning[cite: 1].      | `Python` `Pandas` `SQL`[cite: 1]       |
-| [**NYC Taxi Pulse**](https://github.com/didar-ali-deed/nyc-taxi-pulse)                               | **1M+ validated NYC Yellow Taxi trips** with spatial-temporal demand and revenue analytics[cite: 1].                            | `Python` `SQLite` `Streamlit`[cite: 1] |
-| [**NovaCart Analytics**](https://github.com/didar-ali-deed/novacart-ecommerce-analytics)             | 25 analytical SQL queries paired with a 4-page interactive Power BI & DAX dashboard[cite: 1].                                   | `SQL` `Power BI` `DAX`[cite: 1]        |
+| [**UCI Retail Observatory**](https://github.com/didar-ali-deed/advanced-data-analytics-ml-pipeline)  | 25-stage pipeline across **1M+ rows** with bad-row quarantine, RFM segmentation, and forecasting (**8.1% lower MAE**). | `Python` `SQL` `Power BI`     |
+| [**CFPB Complaint Intelligence**](https://github.com/didar-ali-deed/customer-complaint-intelligence) | Large-scale NLP topic modeling and executive BI reporting across **18.1M consumer complaints**.                        | `SQL` `NLP` `Power BI`        |
+| [**CFPB ETL & Star Schema**](https://github.com/didar-ali-deed/cfpb-consumer-complaint-analysis)     | Reproducible ETL pipeline into a normalized SQLite star schema with automated data-quality reports.                    | `Python` `SQLite` `ETL`       |
+| [**HR Payroll Raw Data Lab**](https://github.com/didar-ali-deed/hr-payroll-raw-data-lab)             | Multi-table synthetic HR benchmark (**1.5M payroll rows**) engineered with realistic anomalies for data cleaning.      | `Python` `Pandas` `SQL`       |
+| [**NYC Taxi Pulse**](https://github.com/didar-ali-deed/nyc-taxi-pulse)                               | **1M+ validated NYC Yellow Taxi trips** with spatial-temporal demand and revenue analytics.                            | `Python` `SQLite` `Streamlit` |
+| [**NovaCart Analytics**](https://github.com/didar-ali-deed/novacart-ecommerce-analytics)             | 25 analytical SQL queries paired with a 4-page interactive Power BI & DAX dashboard.                                   | `SQL` `Power BI` `DAX`        |
 
 #### Full-Stack Tools & Systems Programming
 
 | Project                                                                                | Highlights                                                                                                             | Stack                          |
 | :------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------- | :----------------------------- |
 | [**OptiPix Image Engine**](https://optipix-frontend-kappa.vercel.app)                  | Full-stack image compression, resizing, and format conversion web app with decompression-bomb & rate-limit guardrails. | `FastAPI` `Python` `Vercel`    |
-| [**Linux Resource Monitor**](https://github.com/didar-ali-deed/linux-resource-monitor) | Real-time terminal monitor for CPU, memory, and process metrics parsed directly from `/proc`[cite: 1].                 | `C` `ncurses` `Linux`[cite: 1] |
-| [**Virtual File System**](https://github.com/didar-ali-deed/virtual-file-system)       | In-memory Unix-like filesystem supporting permissions, hard/soft links, and disk persistence[cite: 1].                 | `C` `POSIX`[cite: 1]           |
+| [**Linux Resource Monitor**](https://github.com/didar-ali-deed/linux-resource-monitor) | Real-time terminal monitor for CPU, memory, and process metrics parsed directly from `/proc`.                 | `C` `ncurses` `Linux` |
+| [**Virtual File System**](https://github.com/didar-ali-deed/virtual-file-system)       | In-memory Unix-like filesystem supporting permissions, hard/soft links, and disk persistence.                 | `C` `POSIX`           |
 
 ---
 
@@ -112,16 +112,25 @@ Computer Systems Engineering graduate (**UET Peshawar, 2021–2025**) building *
   </picture>
 </p>
 
-<!-- Row 2: 3D Isometric Contribution Calendar, Language Donut & Commit Radar -->
+<!-- Row 2: 3D Isometric Contribution Calendar -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg">
     <img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D Contribution Graph">
   </picture>
 </p>
 
-<!-- Row 3: Custom Orange Contribution Snake -->
+<!-- Row 3: Generated Language Breakdown and Contribution Radar -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-analytics-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-analytics.svg">
+    <img src="./profile-3d-contrib/profile-analytics.svg" alt="Top programming languages and contribution activity radar">
+  </picture>
+</p>
+
+<!-- Row 4: Custom Orange Contribution Snake -->
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake-dark.svg">
@@ -136,13 +145,13 @@ Computer Systems Engineering graduate (**UET Peshawar, 2021–2025**) building *
 
 ### Publication & Credentials
 
-- **Research Paper:** Didar Ali *et al.*, [*Vocal Sentiments: Transformer Based Speech Emotion Recognition*](https://doi.org/10.21015/vtse.v13i3.2174), *VFAST Transactions on Software Engineering*, 13(3), 187–197 (2025)[cite: 1].
-- **Education:** B.Sc. Computer Systems Engineering — University of Engineering and Technology, Peshawar (2021–2025)[cite: 1].
-- **Certifications:** Google Data Analytics · Google Cybersecurity · NAVTTC Artificial Intelligence (PMYSDP Batch II, 2025)[cite: 1].
+- **Research Paper:** Didar Ali *et al.*, [*Vocal Sentiments: Transformer Based Speech Emotion Recognition*](https://doi.org/10.21015/vtse.v13i3.2174), *VFAST Transactions on Software Engineering*, 13(3), 187–197 (2025).
+- **Education:** B.Sc. Computer Systems Engineering — University of Engineering and Technology, Peshawar (2021–2025).
+- **Certifications:** Google Data Analytics · Google Cybersecurity · NAVTTC Artificial Intelligence (PMYSDP Batch II, 2025).
 
 <div align="center">
   <br>
-  <strong>Open to:</strong> Machine Learning Engineer · AI Engineer · Python Developer · Data Engineer · Data Analyst[cite: 1]
+  <strong>Open to:</strong> Machine Learning Engineer · AI Engineer · Python Developer · Data Engineer · Data Analyst
   <br><br>
   <a href="https://didar-ali.vercel.app"><img src="https://img.shields.io/badge/Explore_Full_Portfolio-didar--ali.vercel.app-FF7417?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 </div>
