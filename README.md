@@ -112,30 +112,12 @@ Computer Systems Engineering graduate (**UET Peshawar, 2021–2025**) building *
   </picture>
 </p>
 
-<!-- Row 2: 3D Isometric Contribution Calendar -->
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg">
-    <img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D Contribution Graph">
-  </picture>
-</p>
-
-<!-- Row 3: Generated Language Breakdown and Contribution Radar -->
+<!-- Generated Language Breakdown and Contribution Radar -->
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-analytics-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-analytics.svg">
     <img src="./profile-3d-contrib/profile-analytics.svg" alt="Top programming languages and contribution activity radar">
-  </picture>
-</p>
-
-<!-- Row 4: Custom Orange Contribution Snake -->
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake.svg" alt="Contribution Snake">
   </picture>
 </p>
 

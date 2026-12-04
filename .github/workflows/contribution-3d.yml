@@ -48,6 +48,17 @@ jobs:
                 totalIssueContributions
                 totalPullRequestContributions
                 totalPullRequestReviewContributions
+                contributionCalendar {
+                  totalContributions
+                  weeks {
+                    contributionDays {
+                      contributionCount
+                      contributionLevel
+                      date
+                      weekday
+                    }
+                  }
+                }
               }
             }
           }
@@ -157,11 +168,35 @@ jobs:
               f'<polygon points="{" ".join(val_pts)}" fill="#FF7417" fill-opacity="0.28" stroke="#FF7417" stroke-width="2.5"/>'
           )
 
+          # Draw a compact, seven-row contribution calendar below the charts.
+          calendar = cc["contributionCalendar"]
+          level_colors = {
+              "NONE": "#EBEDF0",
+              "FIRST_QUARTILE": "#FFEDD5",
+              "SECOND_QUARTILE": "#FED7AA",
+              "THIRD_QUARTILE": "#FDBA74",
+              "FOURTH_QUARTILE": "#F97316",
+          }
+          calendar_parts = [
+              f'<text x="55" y="405" font-size="13" font-family="system-ui, sans-serif" fill="TEXT_COLOR">'
+              f'Contribution activity · {calendar["totalContributions"]} contributions</text>'
+          ]
+          cell_size, cell_gap = 14, 5
+          for week_idx, week in enumerate(calendar["weeks"]):
+              for day in week["contributionDays"]:
+                  x = 55 + week_idx * (cell_size + cell_gap)
+                  y = 425 + day["weekday"] * (cell_size + cell_gap)
+                  color = level_colors.get(day["contributionLevel"], "#EBEDF0")
+                  calendar_parts.append(
+                      f'<rect x="{x}" y="{y}" width="{cell_size}" height="{cell_size}" rx="3" fill="{color}">'
+                      f'<title>{day["date"]}: {day["contributionCount"]} contributions</title></rect>'
+                  )
+
           def render_svg(bg, text_color, grid_color, title_color):
-              body = "\n".join(pie_parts + legend_parts + radar_parts)
+              body = "\n".join(pie_parts + legend_parts + radar_parts + calendar_parts)
               body = body.replace("TEXT_COLOR", text_color).replace("GRID_COLOR", grid_color)
-              return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 350" width="1120" height="350">
-          <rect width="1120" height="350" rx="12" fill="{bg}"/>
+              return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 590" width="1120" height="590">
+          <rect width="1120" height="590" rx="12" fill="{bg}"/>
           <text x="210" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="{title_color}">Languages by Code Size</text>
           <text x="860" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="{title_color}">Contribution Radar</text>
           {body}
