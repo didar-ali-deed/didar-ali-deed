@@ -125,9 +125,9 @@ Computer Systems Engineering graduate (UET Peshawar, 2021 to 2025) working acros
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=didar-ali-deed&bg=0D1117&color=FF7417&line=FF7417&point=F0F6FC&area=true&area_color=FF7417&hide_border=true&title_color=F0F6FC&custom_title=Daily%20Contributions">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=didar-ali-deed&bg=FFFFFF&color=E8590C&line=E8590C&point=1F2328&area=true&area_color=E8590C&hide_border=true&title_color=1F2328&custom_title=Daily%20Contributions">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=didar-ali-deed&hide_border=true&custom_title=Daily%20Contributions" alt="Daily contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg">
+    <img src="./profile-3d-contrib/profile-green.svg" alt="Daily contribution graph">
   </picture>
 </p>
 
