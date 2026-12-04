@@ -113,6 +113,34 @@ Computer Systems Engineering graduate (UET Peshawar, 2021 to 2025) working acros
 
 ---
 
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=0D1117&ring=FF7417&fire=FF7417&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=FF7417&sideLabels=9198A1&dates=9198A1">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true&background=FFFFFF&ring=E8590C&fire=E8590C&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=E8590C&sideLabels=59636E&dates=59636E">
+    <img src="https://streak-stats.demolab.com?user=didar-ali-deed&hide_border=true" alt="GitHub streak">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=didar-ali-deed&bg=0D1117&color=FF7417&line=FF7417&point=F0F6FC&area=true&area_color=FF7417&hide_border=true&title_color=F0F6FC&custom_title=Daily%20Contributions">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=didar-ali-deed&bg=FFFFFF&color=E8590C&line=E8590C&point=1F2328&area=true&area_color=E8590C&hide_border=true&title_color=1F2328&custom_title=Daily%20Contributions">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=didar-ali-deed&hide_border=true&custom_title=Daily%20Contributions" alt="Daily contribution graph">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/didar-ali-deed/didar-ali-deed/output/github-contribution-grid-snake.svg" alt="Contribution snake">
+  </picture>
+</p>
+
+---
+
 <p align="center">
   <strong>Open to:</strong> Machine Learning Engineer · AI Engineer · Python Developer · Data Engineer · Data Analyst
   <br>
