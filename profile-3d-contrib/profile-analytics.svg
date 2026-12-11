@@ -2,24 +2,24 @@
 <rect width="1120" height="590" rx="12" fill="#FFFFFF"/>
 <text x="210" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="#E8590C">Languages by Code Size</text>
 <text x="860" y="34" text-anchor="middle" font-size="16" font-weight="600" font-family="system-ui, sans-serif" fill="#E8590C">Contribution Radar</text>
-<path d="M 210.00 80.00 A 95.0 95.0 0 1 1 131.86 229.03 L 170.52 202.30 A 48.0 48.0 0 1 0 210.00 127.00 Z" fill="#E8590C" stroke="#FFFFFF" stroke-width="1.5"/>
-<path d="M 131.86 229.03 A 95.0 95.0 0 0 1 122.12 138.91 L 165.60 156.77 A 48.0 48.0 0 0 0 170.52 202.30 Z" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
-<path d="M 122.12 138.91 A 95.0 95.0 0 0 1 147.16 103.75 L 178.25 139.00 A 48.0 48.0 0 0 0 165.60 156.77 Z" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.5"/>
-<path d="M 147.16 103.75 A 95.0 95.0 0 0 1 163.53 92.14 L 186.52 133.14 A 48.0 48.0 0 0 0 178.25 139.00 Z" fill="#10B981" stroke="#FFFFFF" stroke-width="1.5"/>
-<path d="M 163.53 92.14 A 95.0 95.0 0 0 1 178.88 85.24 L 194.28 129.65 A 48.0 48.0 0 0 0 186.52 133.14 Z" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="1.5"/>
-<path d="M 178.88 85.24 A 95.0 95.0 0 0 1 210.00 80.00 L 210.00 127.00 A 48.0 48.0 0 0 0 194.28 129.65 Z" fill="#64748B" stroke="#FFFFFF" stroke-width="1.5"/>
-<rect x="335" y="64" width="14" height="14" rx="3" fill="#E8590C"/><text x="357" y="75" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">Jupyter Notebook (65.4%)</text>
+<path d="M 210.00 80.00 A 95.0 95.0 0 1 1 132.08 229.34 L 170.63 202.46 A 48.0 48.0 0 1 0 210.00 127.00 Z" fill="#E8590C" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M 132.08 229.34 A 95.0 95.0 0 0 1 121.94 139.35 L 165.51 156.99 A 48.0 48.0 0 0 0 170.63 202.46 Z" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M 121.94 139.35 A 95.0 95.0 0 0 1 146.77 104.09 L 178.05 139.17 A 48.0 48.0 0 0 0 165.51 156.99 Z" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M 146.77 104.09 A 95.0 95.0 0 0 1 163.06 92.41 L 186.28 133.27 A 48.0 48.0 0 0 0 178.05 139.17 Z" fill="#10B981" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M 163.06 92.41 A 95.0 95.0 0 0 1 178.88 85.24 L 194.27 129.65 A 48.0 48.0 0 0 0 186.28 133.27 Z" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M 178.88 85.24 A 95.0 95.0 0 0 1 210.00 80.00 L 210.00 127.00 A 48.0 48.0 0 0 0 194.27 129.65 Z" fill="#64748B" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="335" y="64" width="14" height="14" rx="3" fill="#E8590C"/><text x="357" y="75" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">Jupyter Notebook (65.3%)</text>
 <rect x="335" y="96" width="14" height="14" rx="3" fill="#2563EB"/><text x="357" y="107" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">Python (15.8%)</text>
 <rect x="335" y="128" width="14" height="14" rx="3" fill="#F59E0B"/><text x="357" y="139" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">TypeScript (7.3%)</text>
 <rect x="335" y="160" width="14" height="14" rx="3" fill="#10B981"/><text x="357" y="171" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">HTML (3.4%)</text>
-<rect x="335" y="192" width="14" height="14" rx="3" fill="#8B5CF6"/><text x="357" y="203" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">JavaScript (2.8%)</text>
+<rect x="335" y="192" width="14" height="14" rx="3" fill="#8B5CF6"/><text x="357" y="203" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">JavaScript (2.9%)</text>
 <rect x="335" y="224" width="14" height="14" rx="3" fill="#64748B"/><text x="357" y="235" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">Other (5.3%)</text>
 <polygon points="860.0,152.5 886.2,171.5 876.2,202.2 843.8,202.2 833.8,171.5" fill="none" stroke="#D0D7DE" stroke-width="1"/>
 <polygon points="860.0,125.0 912.3,163.0 892.3,224.5 827.7,224.5 807.7,163.0" fill="none" stroke="#D0D7DE" stroke-width="1"/>
 <polygon points="860.0,97.5 938.5,154.5 908.5,246.7 811.5,246.7 781.5,154.5" fill="none" stroke="#D0D7DE" stroke-width="1"/>
 <polygon points="860.0,70.0 964.6,146.0 924.7,269.0 795.3,269.0 755.4,146.0" fill="none" stroke="#D0D7DE" stroke-width="1"/>
 <line x1="860.0" y1="180.0" x2="860.0" y2="70.0" stroke="#D0D7DE" stroke-width="1"/>
-<text x="860.0" y="52.0" text-anchor="middle" font-size="12" font-family="system-ui, sans-serif" fill="#1F2328">Commits: 474</text>
+<text x="860.0" y="52.0" text-anchor="middle" font-size="12" font-family="system-ui, sans-serif" fill="#1F2328">Commits: 482</text>
 <line x1="860.0" y1="180.0" x2="964.6" y2="146.0" stroke="#D0D7DE" stroke-width="1"/>
 <text x="987.4" y="140.4" text-anchor="start" font-size="12" font-family="system-ui, sans-serif" fill="#1F2328">Issues: 2</text>
 <line x1="860.0" y1="180.0" x2="924.7" y2="269.0" stroke="#D0D7DE" stroke-width="1"/>
@@ -29,7 +29,7 @@
 <line x1="860.0" y1="180.0" x2="755.4" y2="146.0" stroke="#D0D7DE" stroke-width="1"/>
 <text x="732.6" y="140.4" text-anchor="end" font-size="12" font-family="system-ui, sans-serif" fill="#1F2328">Repos: 34</text>
 <polygon points="860.0,70.0 872.6,175.9 867.8,190.7 852.2,190.7 847.4,175.9" fill="#FF7417" fill-opacity="0.28" stroke="#FF7417" stroke-width="2.5"/>
-<text x="55" y="405" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">Contribution activity · 659 contributions</text>
+<text x="55" y="405" font-size="13" font-family="system-ui, sans-serif" fill="#1F2328">Contribution activity · 667 contributions</text>
 <rect x="55" y="425" width="14" height="14" rx="3" fill="#EBEDF0"><title>2025-12-07: 0 contributions</title></rect>
 <rect x="55" y="444" width="14" height="14" rx="3" fill="#EBEDF0"><title>2025-12-08: 0 contributions</title></rect>
 <rect x="55" y="463" width="14" height="14" rx="3" fill="#EBEDF0"><title>2025-12-09: 0 contributions</title></rect>
@@ -398,5 +398,6 @@
 <rect x="1043" y="444" width="14" height="14" rx="3" fill="#FFEDD5"><title>2026-12-07: 17 contributions</title></rect>
 <rect x="1043" y="463" width="14" height="14" rx="3" fill="#FFEDD5"><title>2026-12-08: 4 contributions</title></rect>
 <rect x="1043" y="482" width="14" height="14" rx="3" fill="#FFEDD5"><title>2026-12-09: 9 contributions</title></rect>
-<rect x="1043" y="501" width="14" height="14" rx="3" fill="#EBEDF0"><title>2026-12-10: 0 contributions</title></rect>
+<rect x="1043" y="501" width="14" height="14" rx="3" fill="#FFEDD5"><title>2026-12-10: 8 contributions</title></rect>
+<rect x="1043" y="520" width="14" height="14" rx="3" fill="#EBEDF0"><title>2026-12-11: 0 contributions</title></rect>
 </svg>
