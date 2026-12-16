@@ -147,7 +147,7 @@ jobs:
             // on each scheduled run instead of reusing an old cached response.
             const refresh = Date.now().toString();
             const cacheBustedReadme = updatedReadme.replace(
-              /(https:\/\/(?:streak-stats\\.demolab\\.com|github-readme-activity-graph\\.vercel\\.app|github-readme-stats\\.vercel\\.app)\/[^)\\s"]+)/g,
+              /(https:\/\/(?:streak-stats\.demolab\\.com|github-readme-activity-graph\.vercel\\.app|github-readme-stats\.vercel\\.app)\/[^)\s"]+)/g,
               url => {
                 const cleanUrl = url.replace(/[?&]refresh=[^&]*/g, "");
                 return cleanUrl + (cleanUrl.includes("?") ? "&" : "?") + "refresh=" + refresh;
