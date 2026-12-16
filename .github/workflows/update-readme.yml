@@ -101,12 +101,12 @@ jobs:
                 let action = payload.action ?? "updated";
                 if (action === "closed" && pr.merged) action = "merged";
                 key = `pr:${repoName}:${pr.number}:${action}`;
-                line = `- **Pull request ${action}** · [#${pr.number} ${safeText(pr.title)}](${pr.html_url}) · [${repoName}](${repoUrl}) · ${date}`;
+                line = `- **Pull request ${action}** · [#${pr.number} ${safeText(pr.title || "Pull request")}](${pr.html_url || (repoUrl + "/pull/" + pr.number)}) · [${repoName}](${repoUrl}) · ${date}`;
               } else if (event.type === "IssuesEvent" && payload.issue) {
                 const issue = payload.issue;
                 const action = payload.action ?? "updated";
                 key = `issue:${repoName}:${issue.number}:${action}`;
-                line = `- **Issue ${action}** · [#${issue.number} ${safeText(issue.title)}](${issue.html_url}) · [${repoName}](${repoUrl}) · ${date}`;
+                line = `- **Issue ${action}** · [#${issue.number} ${safeText(issue.title || "Issue")}](${issue.html_url || (repoUrl + "/issues/" + issue.number)}) · [${repoName}](${repoUrl}) · ${date}`;
               } else if (event.type === "ReleaseEvent" && payload.release) {
                 const release = payload.release;
                 key = `release:${repoName}:${release.id}`;
