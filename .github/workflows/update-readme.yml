@@ -1,0 +1,185 @@
+name: Update Profile README
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-update
+  cancel-in-progress: false
+
+jobs:
+  update-activity:
+    name: Update GitHub Activity
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v6
+
+      - name: Fetch public activity and update README
+        uses: actions/github-script@v9
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const fs = require("fs");
+
+            const username = context.repo.owner;
+            const startMarker = "<!--START_SECTION:activity-->";
+            const endMarker = "<!--END_SECTION:activity-->";
+
+            // Retrieve the user's latest public GitHub events.
+            const { data: events } = await github.request(
+              "GET /users/{username}/events/public",
+              {
+                username,
+                per_page: 100
+              }
+            );
+
+            // Limit the feed to the last 30 days.
+            const cutoff = Date.now() - (30 * 24 * 60 * 60 * 1000);
+
+            const recentEvents = events
+              .filter(event => Date.parse(event.created_at) >= cutoff)
+              .sort((a, b) =>
+                Date.parse(b.created_at) - Date.parse(a.created_at)
+              );
+
+            const safeText = (value) =>
+              String(value ?? "")
+                .replace(/\s+/g, " ")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/\[/g, "\\[")
+                .replace(/\]/g, "\\]")
+                .trim()
+                .slice(0, 110);
+
+            const lines = [];
+
+            for (const event of recentEvents) {
+              const payload = event.payload ?? {};
+              const repoName = event.repo?.name ?? "";
+
+              if (!repoName) continue;
+
+              const repoUrl = `https://github.com/${repoName}`;
+              const date = new Date(event.created_at)
+                .toISOString()
+                .slice(0, 10);
+
+              // Recent commits from public push events.
+              if (event.type === "PushEvent") {
+                const commits = Array.isArray(payload.commits)
+                  ? payload.commits.slice(-2).reverse()
+                  : [];
+
+                // Fallback when GitHub omits individual commit details.
+                if (commits.length === 0 && payload.head) {
+                  commits.push({
+                    sha: payload.head,
+                    message: "Push"
+                  });
+                }
+
+                for (const commit of commits) {
+                  const sha = String(commit.sha ?? payload.head ?? "");
+                  if (!sha) continue;
+
+                  const message = safeText(
+                    String(commit.message ?? "Commit")
+                      .split(/\r?\n/, 1)[0]
+                  );
+
+                  lines.push(
+                    `- **Commit** · [${message}](${repoUrl}/commit/${sha}) · [${repoName}](${repoUrl}) · ${date}`
+                  );
+                }
+              }
+
+              // Pull requests opened, updated, or merged.
+              if (
+                event.type === "PullRequestEvent" &&
+                payload.pull_request
+              ) {
+                const pr = payload.pull_request;
+                let action = payload.action ?? "updated";
+
+                if (action === "closed" && pr.merged) {
+                  action = "merged";
+                }
+
+                lines.push(
+                  `- **Pull request ${action}** · [#${pr.number} ${safeText(pr.title)}](${pr.html_url}) · [${repoName}](${repoUrl}) · ${date}`
+                );
+              }
+
+              // Issues opened, closed, or updated.
+              if (event.type === "IssuesEvent" && payload.issue) {
+                const issue = payload.issue;
+                const action = payload.action ?? "updated";
+
+                lines.push(
+                  `- **Issue ${action}** · [#${issue.number} ${safeText(issue.title)}](${issue.html_url}) · [${repoName}](${repoUrl}) · ${date}`
+                );
+              }
+
+              // Published releases.
+              if (event.type === "ReleaseEvent" && payload.release) {
+                const release = payload.release;
+
+                lines.push(
+                  `- **Release** · [${safeText(release.name || release.tag_name)}](${release.html_url}) · [${repoName}](${repoUrl}) · ${date}`
+                );
+              }
+            }
+
+            // Keep the README concise.
+            const activity = lines.length > 0
+              ? lines.slice(0, 8).join("\n")
+              : "- No public commits, pull requests, issues, or releases in the last 30 days.";
+
+            const readme = fs.readFileSync("README.md", "utf8");
+
+            const startIndex = readme.indexOf(startMarker);
+            const endIndex = readme.indexOf(
+              endMarker,
+              startIndex + startMarker.length
+            );
+
+            if (startIndex === -1 || endIndex === -1) {
+              throw new Error(
+                "README activity markers are missing or incorrectly ordered."
+              );
+            }
+
+            const contentStart = startIndex + startMarker.length;
+
+            const updatedReadme =
+              readme.slice(0, contentStart) +
+              "\n\n" +
+              activity +
+              "\n\n" +
+              readme.slice(endIndex);
+
+            fs.writeFileSync("README.md", updatedReadme);
+
+      - name: Commit README changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md
+          git commit -m "chore: update profile activity"
+          git push
