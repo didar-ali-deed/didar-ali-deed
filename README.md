@@ -163,9 +163,9 @@ This graph visualizes my GitHub contributions day by day, making daily coding ac
 <!--START_SECTION:activity-->
 
 - **Pull request merged** · [#1](https://github.com/didar-ali-deed/speedtest/pull/1) · [didar-ali-deed/speedtest](https://github.com/didar-ali-deed/speedtest) · 2026-12-16
-- **Pull request opened** · [#1 ](undefined) · [didar-ali-deed/speedtest](https://github.com/didar-ali-deed/speedtest) · 2026-12-16
+- **Pull request opened** · [#1](https://github.com/didar-ali-deed/speedtest/pull/1) · [didar-ali-deed/speedtest](https://github.com/didar-ali-deed/speedtest) · 2026-12-16
 - **Pull request merged** · [#1](https://github.com/didar-ali-deed/build-a-price-comparison-page/pull/1) · [didar-ali-deed/build-a-price-comparison-page](https://github.com/didar-ali-deed/build-a-price-comparison-page) · 2026-12-15
-- **Pull request opened** · [#1 ](undefined) · [didar-ali-deed/build-a-price-comparison-page](https://github.com/didar-ali-deed/build-a-price-comparison-page) · 2026-12-15
+- **Pull request opened** · [#1](https://github.com/didar-ali-deed/build-a-price-comparison-page/pull/1) · [didar-ali-deed/build-a-price-comparison-page](https://github.com/didar-ali-deed/build-a-price-comparison-page) · 2026-12-15
 - **Commit** · [Push](https://github.com/didar-ali-deed/novacart-ecommerce-analytics/commit/4866af817ced6a52a8544ea16fdc1e91ff0b90cb) · [didar-ali-deed/novacart-ecommerce-analytics](https://github.com/didar-ali-deed/novacart-ecommerce-analytics) · 2026-12-15
 - **Commit** · [Push](https://github.com/didar-ali-deed/optipix/commit/b9f9d08d31b4f2ddd8f8581c956358b607e3c41e) · [didar-ali-deed/optipix](https://github.com/didar-ali-deed/optipix) · 2026-12-10
 - **Commit** · [Push](https://github.com/didar-ali-deed/didar-ali/commit/c078808c351c751af02600274fbd32d9f94958d8) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-07
