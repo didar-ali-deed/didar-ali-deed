@@ -148,8 +148,14 @@ I enjoy taking projects from raw data and problem definition through to validate
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages">
   <br>
   <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-  <br>
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph">
+</div>
+
+## Daily Commit Activity
+
+This graph visualizes my GitHub contributions day by day, making daily coding activity and consistency easy to track.
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true" alt="Daily GitHub commit and contribution activity graph">
 </div>
 
 ## Recent GitHub Activity
