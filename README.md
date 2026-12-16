@@ -149,7 +149,7 @@ I enjoy taking projects from raw data and problem definition through to validate
   <br>
   <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
   <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph">
 </div>
 
 ## Recent GitHub Activity
