@@ -155,7 +155,7 @@ I enjoy taking projects from raw data and problem definition through to validate
 Live daily contribution history across my public GitHub repositories. The profile workflow refreshes image URLs every two hours to reduce stale image caching.
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true" alt="Daily GitHub commit and contribution activity graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true" alt="Daily GitHub commit and contribution activity graph">
 </div>
 
 ## Recent GitHub Activity
