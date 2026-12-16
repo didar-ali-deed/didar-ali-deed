@@ -147,7 +147,7 @@ I enjoy taking projects from raw data and problem definition through to validate
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub profile statistics">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages">
   <br>
-  <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi" alt="GitHub contribution streak">
 </div>
 
 ## Daily Commit Activity
