@@ -67,7 +67,7 @@ I enjoy taking projects from raw data and problem definition through to validate
   <tr>
     <td width="50%" valign="top">
       <h3>🎙️ <a href="https://github.com/didar-ali-deed/Vocal-Sentiment-SER">Speech Emotion Recognition</a></h3>
-      <p>Fine-tuned Wav2Vec2 with noise augmentation for speech emotion recognition; achieved 79% accuracy.</p>
+      <p>Wav2Vec2 speech embeddings with a PyTorch MLP for eight emotion classes; published research reports 79.01%, while the repository's current local evaluation reports 78.93% on a reused validation split.</p>
       <p><b>Published research</b> · VFAST Transactions on Software Engineering (2025)</p>
       <sub>Python · PyTorch · Wav2Vec2 · Librosa · Transformers</sub>
     </td>
@@ -83,8 +83,8 @@ I enjoy taking projects from raw data and problem definition through to validate
 <details>
   <summary><b>More projects</b></summary>
   <br>
-  - <a href="https://github.com/didar-ali-deed/health-ai-super-app">AI Health Super App</a> — ML-based diabetes, Parkinson's disease, and pneumonia prediction demos.
-  - <a href="https://github.com/didar-ali-deed/customer-complaint-intelligence">Customer Complaint Intelligence</a> — customer complaint analytics and text intelligence.
+  - <a href="https://github.com/didar-ali-deed/health-ai-super-app">AI Health Super App</a> — Educational ML demos for diabetes, Parkinson's-related screening, and pneumonia image classification; not clinically validated.
+  - <a href="https://github.com/didar-ali-deed/customer-complaint-intelligence">Customer Complaint Intelligence</a> — CFPB complaint analytics with chunked ETL, SQLite star-schema modelling, 32 SQL analyses, and exploratory topic analysis of company public responses.
   - <a href="https://github.com/didar-ali-deed/customer-churn-prediction-ml">Customer Churn Prediction</a> — predictive modelling for customer churn.
 </details>
 
@@ -162,9 +162,9 @@ This graph visualizes my GitHub contributions day by day, making daily coding ac
 
 <!--START_SECTION:activity-->
 
-- **Pull request merged** · [#1 ](undefined) · [didar-ali-deed/speedtest](https://github.com/didar-ali-deed/speedtest) · 2026-12-16
+- **Pull request merged** · [#1](https://github.com/didar-ali-deed/speedtest/pull/1) · [didar-ali-deed/speedtest](https://github.com/didar-ali-deed/speedtest) · 2026-12-16
 - **Pull request opened** · [#1 ](undefined) · [didar-ali-deed/speedtest](https://github.com/didar-ali-deed/speedtest) · 2026-12-16
-- **Pull request merged** · [#1 ](undefined) · [didar-ali-deed/build-a-price-comparison-page](https://github.com/didar-ali-deed/build-a-price-comparison-page) · 2026-12-15
+- **Pull request merged** · [#1](https://github.com/didar-ali-deed/build-a-price-comparison-page/pull/1) · [didar-ali-deed/build-a-price-comparison-page](https://github.com/didar-ali-deed/build-a-price-comparison-page) · 2026-12-15
 - **Pull request opened** · [#1 ](undefined) · [didar-ali-deed/build-a-price-comparison-page](https://github.com/didar-ali-deed/build-a-price-comparison-page) · 2026-12-15
 - **Commit** · [Push](https://github.com/didar-ali-deed/novacart-ecommerce-analytics/commit/4866af817ced6a52a8544ea16fdc1e91ff0b90cb) · [didar-ali-deed/novacart-ecommerce-analytics](https://github.com/didar-ali-deed/novacart-ecommerce-analytics) · 2026-12-15
 - **Commit** · [Push](https://github.com/didar-ali-deed/optipix/commit/b9f9d08d31b4f2ddd8f8581c956358b607e3c41e) · [didar-ali-deed/optipix](https://github.com/didar-ali-deed/optipix) · 2026-12-10
