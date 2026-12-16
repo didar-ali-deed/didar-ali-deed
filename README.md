@@ -162,6 +162,12 @@ Live daily contribution history across my public GitHub repositories. The profil
 
 <!--START_SECTION:activity-->
 
+- **Pull request merged** · [#1 Pull request](https://github.com/didar-ali-deed/ChitralEstate/pull/1) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
+- **Commit** · [Merge Python Flask migration](https://github.com/didar-ali-deed/ChitralEstate/commit/88b2782eb997eb80fb63ccab36bef53a63655337) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
+- **Pull request opened** · [#1 Pull request](https://github.com/didar-ali-deed/ChitralEstate/pull/1) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
+- **Commit** · [chore(migration): add tests and setup docs; remove legacy MERN stack](https://github.com/didar-ali-deed/ChitralEstate/commit/8c52217755ce6845822c3eb3fd8e72600f458af3) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
+- **Commit** · [feat(ui): add responsive property marketplace and account templates](https://github.com/didar-ali-deed/ChitralEstate/commit/3c74579bf5866a6dd699688989ab2ed019e5108b) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
+- **Commit** · [feat(python): scaffold Flask app, authentication and property domain](https://github.com/didar-ali-deed/ChitralEstate/commit/2e1669383d3b9dc9dcdf329289d8606d0b6933a5) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
 - **Commit** · [fix: make activity links resilient to partial event payloads](https://github.com/didar-ali-deed/didar-ali-deed/commit/3faa6571520ef81ae3f21602b4568ddf19ffbd3f) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
 - **Commit** · [fix: show recent commits across repositories in profile activity](https://github.com/didar-ali-deed/didar-ali-deed/commit/d6cfd63d8a6b42f92bd534f8408b300b54aaa6c2) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
 - **Commit** · [docs: remove stray footer heading](https://github.com/didar-ali-deed/cfpb-consumer-complaint-analysis/commit/49e39a8b51c9e423c498aff2cf18ee2f3ea51be1) · [didar-ali-deed/cfpb-consumer-complaint-analysis](https://github.com/didar-ali-deed/cfpb-consumer-complaint-analysis) · 2026-12-16
@@ -176,12 +182,6 @@ Live daily contribution history across my public GitHub repositories. The profil
 - **Commit** · [docs: add full-stack project README](https://github.com/didar-ali-deed/ChitralEstate/commit/e1c43fd1d98c4a22f71a668c5f5794f2bedeac20) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
 - **Commit** · [docs: complete project author section](https://github.com/didar-ali-deed/customer-complaint-intelligence/commit/599dec19787c855ea6f83b2068b807605faa744c) · [didar-ali-deed/customer-complaint-intelligence](https://github.com/didar-ali-deed/customer-complaint-intelligence) · 2026-12-16
 - **Commit** · [docs: replace template README with project documentation](https://github.com/didar-ali-deed/NFC-e-Passport-reader/commit/fcd7e065f89a9f5766d1a15404b4f394eea2dc55) · [didar-ali-deed/NFC-e-Passport-reader](https://github.com/didar-ali-deed/NFC-e-Passport-reader) · 2026-12-16
-- **Commit** · [Improve README documentation](https://github.com/didar-ali-deed/health-ai-super-app/commit/aedcaafbc93d039bfc297cb0d7c1f376ca96eec1) · [didar-ali-deed/health-ai-super-app](https://github.com/didar-ali-deed/health-ai-super-app) · 2026-12-16
-- **Commit** · [Improve README documentation](https://github.com/didar-ali-deed/virtual-file-system/commit/0a3b3a341c1ae8a27c30d1ef7277c991adf9488e) · [didar-ali-deed/virtual-file-system](https://github.com/didar-ali-deed/virtual-file-system) · 2026-12-16
-- **Commit** · [Improve README documentation](https://github.com/didar-ali-deed/emotion-detection-lstm/commit/d35d0bc38780caf3c9acb0cce4175e2e5805d6cc) · [didar-ali-deed/emotion-detection-lstm](https://github.com/didar-ali-deed/emotion-detection-lstm) · 2026-12-16
-- **Commit** · [Improve README documentation](https://github.com/didar-ali-deed/linux-resource-monitor/commit/7abc3ce05435962d4b7061b2faeabc94a2dde8e5) · [didar-ali-deed/linux-resource-monitor](https://github.com/didar-ali-deed/linux-resource-monitor) · 2026-12-16
-- **Commit** · [Improve README documentation](https://github.com/didar-ali-deed/A-hybrid-Approach-To-SER/commit/1e189680b81ca06b3c83878e656851ca9270d096) · [didar-ali-deed/A-hybrid-Approach-To-SER](https://github.com/didar-ali-deed/A-hybrid-Approach-To-SER) · 2026-12-16
-- **Commit** · [Improve README documentation](https://github.com/didar-ali-deed/Blogging-Website/commit/db9f001e7f853c41e080e475ce0bc95f73004384) · [didar-ali-deed/Blogging-Website](https://github.com/didar-ali-deed/Blogging-Website) · 2026-12-16
 
 <!--END_SECTION:activity-->
 
