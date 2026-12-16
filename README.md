@@ -162,6 +162,8 @@ This graph visualizes my GitHub contributions day by day, making daily coding ac
 
 <!--START_SECTION:activity-->
 
+- **Commit** · [fix: make activity links resilient to partial event payloads](https://github.com/didar-ali-deed/didar-ali-deed/commit/3faa6571520ef81ae3f21602b4568ddf19ffbd3f) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
+- **Commit** · [fix: show recent commits across repositories in profile activity](https://github.com/didar-ali-deed/didar-ali-deed/commit/d6cfd63d8a6b42f92bd534f8408b300b54aaa6c2) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
 - **Commit** · [docs: remove stray footer heading](https://github.com/didar-ali-deed/cfpb-consumer-complaint-analysis/commit/49e39a8b51c9e423c498aff2cf18ee2f3ea51be1) · [didar-ali-deed/cfpb-consumer-complaint-analysis](https://github.com/didar-ali-deed/cfpb-consumer-complaint-analysis) · 2026-12-16
 - **Commit** · [docs: repair all recent activity pull request links](https://github.com/didar-ali-deed/didar-ali-deed/commit/fcf525a6c03f5adbb23393ed2a04bb5bd8aea7fd) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
 - **Commit** · [docs: document synthetic churn dataset and API workflow](https://github.com/didar-ali-deed/fastapi-based-churn-prediction/commit/9ba3b8759eed4db39e1ed6bcd9f31253e599f4ef) · [didar-ali-deed/fastapi-based-churn-prediction](https://github.com/didar-ali-deed/fastapi-based-churn-prediction) · 2026-12-16
@@ -180,8 +182,6 @@ This graph visualizes my GitHub contributions day by day, making daily coding ac
 - **Commit** · [Improve README documentation](https://github.com/didar-ali-deed/linux-resource-monitor/commit/7abc3ce05435962d4b7061b2faeabc94a2dde8e5) · [didar-ali-deed/linux-resource-monitor](https://github.com/didar-ali-deed/linux-resource-monitor) · 2026-12-16
 - **Commit** · [Improve README documentation](https://github.com/didar-ali-deed/A-hybrid-Approach-To-SER/commit/1e189680b81ca06b3c83878e656851ca9270d096) · [didar-ali-deed/A-hybrid-Approach-To-SER](https://github.com/didar-ali-deed/A-hybrid-Approach-To-SER) · 2026-12-16
 - **Commit** · [Improve README documentation](https://github.com/didar-ali-deed/Blogging-Website/commit/db9f001e7f853c41e080e475ce0bc95f73004384) · [didar-ali-deed/Blogging-Website](https://github.com/didar-ali-deed/Blogging-Website) · 2026-12-16
-- **Commit** · [Add daily commit activity section to profile README](https://github.com/didar-ali-deed/didar-ali-deed/commit/6a530cddc88c38abe270749a39ab7d97cd3748c7) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Pull request merged** · [#2 ](undefined) · [didar-ali-deed/build-a-price-comparison-page](https://github.com/didar-ali-deed/build-a-price-comparison-page) · 2026-12-16
 
 <!--END_SECTION:activity-->
 
