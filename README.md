@@ -162,6 +162,11 @@ Live daily contribution history across my public GitHub repositories. The profil
 
 <!--START_SECTION:activity-->
 
+- **Commit** · [fix: align streak card with Pakistan timezone](https://github.com/didar-ali-deed/didar-ali-deed/commit/2912d5191c21a2d528ef324c446372a2df383cd3) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
+- **Commit** · [fix: use canonical Cloudflare activity graph endpoint](https://github.com/didar-ali-deed/didar-ali-deed/commit/d8c01d87a07a974b17a12bdd1d1c2f391d76a5c4) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
+- **Commit** · [fix: correct profile image cache refresh matching](https://github.com/didar-ali-deed/didar-ali-deed/commit/78023e8fb740d1407f983420c7de35dd3948c4cb) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
+- **Commit** · [ci: refresh profile graph and streak image caches](https://github.com/didar-ali-deed/didar-ali-deed/commit/eb3b603d2002bf5fa637a9f5bcbf01c0069e4337) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
+- **Commit** · [docs: switch profile activity graph to maintained endpoint](https://github.com/didar-ali-deed/didar-ali-deed/commit/66df4dc5789593d43b6ad5a0456e6b0c4bb45ac2) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
 - **Pull request merged** · [#1 Pull request](https://github.com/didar-ali-deed/ChitralEstate/pull/1) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
 - **Commit** · [Merge Python Flask migration](https://github.com/didar-ali-deed/ChitralEstate/commit/88b2782eb997eb80fb63ccab36bef53a63655337) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
 - **Pull request opened** · [#1 Pull request](https://github.com/didar-ali-deed/ChitralEstate/pull/1) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
@@ -177,11 +182,6 @@ Live daily contribution history across my public GitHub repositories. The profil
 - **Commit** · [docs: fix portfolio claims and activity links](https://github.com/didar-ali-deed/didar-ali-deed/commit/d143608f3c9a1527c11429434957f2140b2dfe03) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
 - **Commit** · [docs: rewrite README around current prototype implementation](https://github.com/didar-ali-deed/frontend-supperapp/commit/ae5588da0d71ec46ae8c8be7190262e2b324fa07) · [didar-ali-deed/frontend-supperapp](https://github.com/didar-ali-deed/frontend-supperapp) · 2026-12-16
 - **Commit** · [docs: fix local health-check URL](https://github.com/didar-ali-deed/maternal_disease_risk/commit/f55a2cd77606098f1ab30ae73a002cee1aa14fcf) · [didar-ali-deed/maternal_disease_risk](https://github.com/didar-ali-deed/maternal_disease_risk) · 2026-12-16
-- **Commit** · [docs: improve API setup and medical-use limitations](https://github.com/didar-ali-deed/maternal_disease_risk/commit/fc35d5ef131f3c199d5c60123346c9322c545c00) · [didar-ali-deed/maternal_disease_risk](https://github.com/didar-ali-deed/maternal_disease_risk) · 2026-12-16
-- **Commit** · [docs: correct setup and deployment guidance](https://github.com/didar-ali-deed/sentiment-analysis-bert-fastapi-imdb/commit/533a88f13d420c8375ab8ea3fbb6d299ba14bda5) · [didar-ali-deed/sentiment-analysis-bert-fastapi-imdb](https://github.com/didar-ali-deed/sentiment-analysis-bert-fastapi-imdb) · 2026-12-16
-- **Commit** · [docs: add full-stack project README](https://github.com/didar-ali-deed/ChitralEstate/commit/e1c43fd1d98c4a22f71a668c5f5794f2bedeac20) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
-- **Commit** · [docs: complete project author section](https://github.com/didar-ali-deed/customer-complaint-intelligence/commit/599dec19787c855ea6f83b2068b807605faa744c) · [didar-ali-deed/customer-complaint-intelligence](https://github.com/didar-ali-deed/customer-complaint-intelligence) · 2026-12-16
-- **Commit** · [docs: replace template README with project documentation](https://github.com/didar-ali-deed/NFC-e-Passport-reader/commit/fcd7e065f89a9f5766d1a15404b4f394eea2dc55) · [didar-ali-deed/NFC-e-Passport-reader](https://github.com/didar-ali-deed/NFC-e-Passport-reader) · 2026-12-16
 
 <!--END_SECTION:activity-->
 
