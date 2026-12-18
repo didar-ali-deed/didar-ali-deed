@@ -144,10 +144,10 @@ I enjoy taking projects from raw data and problem definition through to validate
 ## GitHub at a Glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&refresh=1797604112432" alt="GitHub profile statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&refresh=1797604112432" alt="Most used languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&refresh=1797624670055" alt="GitHub profile statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&refresh=1797624670055" alt="Most used languages">
   <br>
-  <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi&refresh=1797604112432" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi&refresh=1797624670055" alt="GitHub contribution streak">
 </div>
 
 ## Daily Commit Activity
@@ -155,7 +155,7 @@ I enjoy taking projects from raw data and problem definition through to validate
 Live daily contribution history across my GitHub repositories. The profile workflow refreshes image URLs every two hours to reduce stale image caching.
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true&refresh=1797604112432" alt="Daily GitHub commit and contribution activity graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true&refresh=1797624670055" alt="Daily GitHub commit and contribution activity graph">
 </div>
 
 ## Recent GitHub Activity
