@@ -144,10 +144,10 @@ I enjoy taking projects from raw data and problem definition through to validate
 ## GitHub at a Glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&refresh=1797625629152" alt="GitHub profile statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&refresh=1797625629152" alt="Most used languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&refresh=1797630936854" alt="GitHub profile statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&refresh=1797630936854" alt="Most used languages">
   <br>
-  <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi&refresh=1797625629152" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi&refresh=1797630936854" alt="GitHub contribution streak">
 </div>
 
 ## Daily Commit Activity
@@ -155,33 +155,33 @@ I enjoy taking projects from raw data and problem definition through to validate
 Live daily contribution history across my GitHub repositories. The profile workflow refreshes image URLs every two hours to reduce stale image caching.
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true&refresh=1797625629152" alt="Daily GitHub commit and contribution activity graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true&refresh=1797630936854" alt="Daily GitHub commit and contribution activity graph">
 </div>
 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
 
+- **Pull request merged** · [#10 Pull request](https://github.com/didar-ali-deed/didar-ali/pull/10) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Beautify repository README and improve project documentation (#10)](https://github.com/didar-ali-deed/didar-ali/commit/49f4995f4df55c36bb9026bad3191c2b2f96c81a) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Pull request opened** · [#10 Pull request](https://github.com/didar-ali-deed/didar-ali/pull/10) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Pull request merged** · [#9 Pull request](https://github.com/didar-ali-deed/didar-ali/pull/9) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Align Interactive Demo card widths (#9)](https://github.com/didar-ali-deed/didar-ali/commit/894b3611a8fe1c5d2bb31dd4225ebc15d4fe6201) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Pull request opened** · [#9 Pull request](https://github.com/didar-ali-deed/didar-ali/pull/9) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Pull request merged** · [#8 Pull request](https://github.com/didar-ali-deed/didar-ali/pull/8) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Merge pull request #8 from didar-ali-deed/design/premium-portfolio-refresh](https://github.com/didar-ali-deed/didar-ali/commit/0f0aff0b2e39a5f7ae645030e0ec2000934fc13d) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Restore page metadata contract and preserve accessible role details](https://github.com/didar-ali-deed/didar-ali/commit/a939a480db0e94d46fbdff4b83d16f95b81c786a) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Preserve complete role details with a concise hero label](https://github.com/didar-ali-deed/didar-ali/commit/e7dacf4e77069b1191cf1024f34790aae673f713) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Preserve established portfolio page title](https://github.com/didar-ali-deed/didar-ali/commit/93e8c0746d699e0dda28e7182f8123e57859f6d2) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Keep full role semantics while emphasizing primary hero role](https://github.com/didar-ali-deed/didar-ali/commit/af5669ab782f4ebcb3f06e3be692ae1cc54cc1c7) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Clarify primary professional positioning in hero](https://github.com/didar-ali-deed/didar-ali/commit/ee3108c01ad09908665e120f1739aa1e86912fc2) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Refine portfolio page title and SEO description](https://github.com/didar-ali-deed/didar-ali/commit/026468bac841d1ac17ca7169af7f88eee17c141d) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Load refined portfolio design stylesheet and update brand line](https://github.com/didar-ali-deed/didar-ali/commit/d4ea234957c32631ad07b996403c98185f284fa8) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
+- **Commit** · [Add premium responsive portfolio design layer](https://github.com/didar-ali-deed/didar-ali/commit/615b2cbb57e1bd49337f3e06b981965ac158251c) · [didar-ali-deed/didar-ali](https://github.com/didar-ali-deed/didar-ali) · 2026-12-18
 - **Commit** · [Update README for GitHub contribution history clarity](https://github.com/didar-ali-deed/didar-ali-deed/commit/a6697444235c345f6e76d905b51040000adced29) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-18
 - **Commit** · [Fix regex for URL cache busting in README update](https://github.com/didar-ali-deed/didar-ali-deed/commit/1d412590103be70b924cc4b830edde2bb417ae25) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-17
-- **Commit** · [fix: align streak card with Pakistan timezone](https://github.com/didar-ali-deed/didar-ali-deed/commit/2912d5191c21a2d528ef324c446372a2df383cd3) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Commit** · [fix: use canonical Cloudflare activity graph endpoint](https://github.com/didar-ali-deed/didar-ali-deed/commit/d8c01d87a07a974b17a12bdd1d1c2f391d76a5c4) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Commit** · [fix: correct profile image cache refresh matching](https://github.com/didar-ali-deed/didar-ali-deed/commit/78023e8fb740d1407f983420c7de35dd3948c4cb) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Commit** · [ci: refresh profile graph and streak image caches](https://github.com/didar-ali-deed/didar-ali-deed/commit/eb3b603d2002bf5fa637a9f5bcbf01c0069e4337) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Commit** · [docs: switch profile activity graph to maintained endpoint](https://github.com/didar-ali-deed/didar-ali-deed/commit/66df4dc5789593d43b6ad5a0456e6b0c4bb45ac2) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Pull request merged** · [#1 Pull request](https://github.com/didar-ali-deed/ChitralEstate/pull/1) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
-- **Commit** · [Merge Python Flask migration](https://github.com/didar-ali-deed/ChitralEstate/commit/88b2782eb997eb80fb63ccab36bef53a63655337) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
-- **Pull request opened** · [#1 Pull request](https://github.com/didar-ali-deed/ChitralEstate/pull/1) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
-- **Commit** · [chore(migration): add tests and setup docs; remove legacy MERN stack](https://github.com/didar-ali-deed/ChitralEstate/commit/8c52217755ce6845822c3eb3fd8e72600f458af3) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
-- **Commit** · [feat(ui): add responsive property marketplace and account templates](https://github.com/didar-ali-deed/ChitralEstate/commit/3c74579bf5866a6dd699688989ab2ed019e5108b) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
-- **Commit** · [feat(python): scaffold Flask app, authentication and property domain](https://github.com/didar-ali-deed/ChitralEstate/commit/2e1669383d3b9dc9dcdf329289d8606d0b6933a5) · [didar-ali-deed/ChitralEstate](https://github.com/didar-ali-deed/ChitralEstate) · 2026-12-16
-- **Commit** · [fix: make activity links resilient to partial event payloads](https://github.com/didar-ali-deed/didar-ali-deed/commit/3faa6571520ef81ae3f21602b4568ddf19ffbd3f) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Commit** · [fix: show recent commits across repositories in profile activity](https://github.com/didar-ali-deed/didar-ali-deed/commit/d6cfd63d8a6b42f92bd534f8408b300b54aaa6c2) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Commit** · [docs: remove stray footer heading](https://github.com/didar-ali-deed/cfpb-consumer-complaint-analysis/commit/49e39a8b51c9e423c498aff2cf18ee2f3ea51be1) · [didar-ali-deed/cfpb-consumer-complaint-analysis](https://github.com/didar-ali-deed/cfpb-consumer-complaint-analysis) · 2026-12-16
-- **Commit** · [docs: repair all recent activity pull request links](https://github.com/didar-ali-deed/didar-ali-deed/commit/fcf525a6c03f5adbb23393ed2a04bb5bd8aea7fd) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Commit** · [docs: document synthetic churn dataset and API workflow](https://github.com/didar-ali-deed/fastapi-based-churn-prediction/commit/9ba3b8759eed4db39e1ed6bcd9f31253e599f4ef) · [didar-ali-deed/fastapi-based-churn-prediction](https://github.com/didar-ali-deed/fastapi-based-churn-prediction) · 2026-12-16
-- **Commit** · [docs: remove stray heading from NGO analysis README](https://github.com/didar-ali-deed/pakistan-ngo-impact-analysis/commit/bcfd1f28a5ad2a6812925e13d8e94323605cf21b) · [didar-ali-deed/pakistan-ngo-impact-analysis](https://github.com/didar-ali-deed/pakistan-ngo-impact-analysis) · 2026-12-16
-- **Commit** · [docs: fix portfolio claims and activity links](https://github.com/didar-ali-deed/didar-ali-deed/commit/d143608f3c9a1527c11429434957f2140b2dfe03) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
+- **Commit** · [updates](https://github.com/didar-ali-deed/annual_income_predictions/commit/1de3888f6d2b99dfccc308a0db683b0138731384) · [didar-ali-deed/annual_income_predictions](https://github.com/didar-ali-deed/annual_income_predictions) · 2026-12-16
+- **Commit** · [Add project documentation and setup instructions](https://github.com/didar-ali-deed/annual_income_predictions/commit/5fea05371d8df6168127245208b48dc57ef6d4a1) · [didar-ali-deed/annual_income_predictions](https://github.com/didar-ali-deed/annual_income_predictions) · 2026-12-16
 
 <!--END_SECTION:activity-->
 
