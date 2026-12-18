@@ -144,10 +144,10 @@ I enjoy taking projects from raw data and problem definition through to validate
 ## GitHub at a Glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&refresh=1797578712200" alt="GitHub profile statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&refresh=1797578712200" alt="Most used languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&refresh=1797604112432" alt="GitHub profile statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&refresh=1797604112432" alt="Most used languages">
   <br>
-  <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi&refresh=1797578712200" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi&refresh=1797604112432" alt="GitHub contribution streak">
 </div>
 
 ## Daily Commit Activity
@@ -155,13 +155,14 @@ I enjoy taking projects from raw data and problem definition through to validate
 Live daily contribution history across my GitHub repositories. The profile workflow refreshes image URLs every two hours to reduce stale image caching.
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true&refresh=1797578712200" alt="Daily GitHub commit and contribution activity graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=didar-ali-deed&theme=tokyo-night&hide_border=true&area=true&refresh=1797604112432" alt="Daily GitHub commit and contribution activity graph">
 </div>
 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
 
+- **Commit** · [Update README for GitHub contribution history clarity](https://github.com/didar-ali-deed/didar-ali-deed/commit/a6697444235c345f6e76d905b51040000adced29) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-18
 - **Commit** · [Fix regex for URL cache busting in README update](https://github.com/didar-ali-deed/didar-ali-deed/commit/1d412590103be70b924cc4b830edde2bb417ae25) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-17
 - **Commit** · [fix: align streak card with Pakistan timezone](https://github.com/didar-ali-deed/didar-ali-deed/commit/2912d5191c21a2d528ef324c446372a2df383cd3) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
 - **Commit** · [fix: use canonical Cloudflare activity graph endpoint](https://github.com/didar-ali-deed/didar-ali-deed/commit/d8c01d87a07a974b17a12bdd1d1c2f391d76a5c4) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
@@ -181,7 +182,6 @@ Live daily contribution history across my GitHub repositories. The profile workf
 - **Commit** · [docs: document synthetic churn dataset and API workflow](https://github.com/didar-ali-deed/fastapi-based-churn-prediction/commit/9ba3b8759eed4db39e1ed6bcd9f31253e599f4ef) · [didar-ali-deed/fastapi-based-churn-prediction](https://github.com/didar-ali-deed/fastapi-based-churn-prediction) · 2026-12-16
 - **Commit** · [docs: remove stray heading from NGO analysis README](https://github.com/didar-ali-deed/pakistan-ngo-impact-analysis/commit/bcfd1f28a5ad2a6812925e13d8e94323605cf21b) · [didar-ali-deed/pakistan-ngo-impact-analysis](https://github.com/didar-ali-deed/pakistan-ngo-impact-analysis) · 2026-12-16
 - **Commit** · [docs: fix portfolio claims and activity links](https://github.com/didar-ali-deed/didar-ali-deed/commit/d143608f3c9a1527c11429434957f2140b2dfe03) · [didar-ali-deed/didar-ali-deed](https://github.com/didar-ali-deed/didar-ali-deed) · 2026-12-16
-- **Commit** · [docs: rewrite README around current prototype implementation](https://github.com/didar-ali-deed/frontend-supperapp/commit/ae5588da0d71ec46ae8c8be7190262e2b324fa07) · [didar-ali-deed/frontend-supperapp](https://github.com/didar-ali-deed/frontend-supperapp) · 2026-12-16
 
 <!--END_SECTION:activity-->
 
