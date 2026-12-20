@@ -1,0 +1,76 @@
+name: Refresh Profile Card Cache
+
+on:
+  # Refresh external profile-card images once per day.
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-card-cache
+  cancel-in-progress: false
+
+jobs:
+  refresh-cards:
+    name: Refresh profile card image URLs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Rotate cache-busting parameters
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+
+          const readmePath = "README.md";
+          const readme = fs.readFileSync(readmePath, "utf8");
+          const cacheKey = new Date().toISOString().slice(0, 10).replaceAll("-", "");
+          const cardUrlPattern =
+            /https:\/\/(?:streak-stats\.demolab\.com|github-readme-stats\.vercel\.app)[^\s"')<>]*/g;
+          const matches = readme.match(cardUrlPattern) || [];
+
+          if (matches.length === 0) {
+            throw new Error("No supported profile-card image URLs were found.");
+          }
+
+          let changed = 0;
+          const updated = readme.replace(cardUrlPattern, (rawUrl) => {
+            const cleanUrl = rawUrl.replace(/[?&]refresh=[^&]*/g, "");
+            const nextUrl =
+              cleanUrl + (cleanUrl.includes("?") ? "&" : "?") + "refresh=" + cacheKey;
+
+            if (nextUrl !== rawUrl) changed += 1;
+            return nextUrl;
+          });
+
+          if (changed > 0) {
+            fs.writeFileSync(readmePath, updated);
+          }
+
+          console.log(
+            changed > 0
+              ? `Updated ${changed} profile-card URLs with cache key ${cacheKey}.`
+              : `Profile-card URLs already use cache key ${cacheKey}; no change needed.`
+          );
+          NODE
+
+      - name: Commit refreshed image URLs
+        shell: bash
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Profile card URLs are already current."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh profile card cache"
+          git push
