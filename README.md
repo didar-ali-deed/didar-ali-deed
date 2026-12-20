@@ -148,18 +148,18 @@ I enjoy taking projects from raw data and problem definition through to validate
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&card_width=420&refresh=1797734520000" width="420" height="180" alt="GitHub profile statistics">
+      <img src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&card_width=420&refresh=20261220" width="420" height="180" alt="GitHub profile statistics">
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&card_width=420&refresh=1797734520000" width="420" height="180" alt="Most used languages">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=didar-ali-deed&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&card_width=420&refresh=20261220" width="420" height="180" alt="Most used languages">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&hide=stars,commits,prs,issues,contribs&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&hide_border=true&theme=tokyonight&custom_title=Contribution%20Breakdown&card_width=420&refresh=1797734520000" width="420" height="180" alt="Contribution breakdown">
+      <img src="https://github-readme-stats.vercel.app/api?username=didar-ali-deed&hide=stars,commits,prs,issues,contribs&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&hide_border=true&theme=tokyonight&custom_title=Contribution%20Breakdown&card_width=420&refresh=20261220" width="420" height="180" alt="Contribution breakdown">
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi&card_width=420&card_height=180&refresh=1797734520000" width="420" height="180" alt="GitHub contribution streak">
+      <img src="https://streak-stats.demolab.com?user=didar-ali-deed&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi&card_width=420&card_height=180&refresh=20261220" width="420" height="180" alt="GitHub contribution streak">
     </td>
   </tr>
 </table>
