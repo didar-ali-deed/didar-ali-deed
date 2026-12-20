@@ -3,7 +3,7 @@
 
 # DIDAR ALI
 
-### Data Analyst · AI/ML Engineer · Python Backend Developer
+### Python & Applied AI Engineer | Data Analytics & Data Engineering | Machine Learning
 
 **Turning data into decisions and ideas into dependable software.**
 
