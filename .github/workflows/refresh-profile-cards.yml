@@ -1,9 +1,10 @@
 name: Refresh Profile Card Cache
 
 on:
-  # Refresh external profile-card images once per day.
+  # Refresh profile-card images twice daily: 02:00 and 14:00 Asia/Karachi (UTC+5).
   schedule:
-    - cron: "23 1 * * *"
+    # GitHub Actions cron uses UTC: 21:00 UTC = 02:00 PKT; 09:00 UTC = 14:00 PKT.
+    - cron: "0 9,21 * * *"
   workflow_dispatch:
 
 permissions:
