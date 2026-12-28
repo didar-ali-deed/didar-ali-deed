@@ -1,0 +1,64 @@
+name: Update GitHub Profile Stats
+
+on:
+  # Refresh generated cards hourly so commits in any repository are reflected promptly.
+  schedule:
+    - cron: "23 * * * *"
+  push:
+    paths:
+      - ".github/workflows/refresh-profile-cards.yml"
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-github-profile-stats
+  cancel-in-progress: false
+
+jobs:
+  update-stats:
+    name: Generate and refresh profile statistics
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v7
+
+      - name: Generate streak statistics SVG
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: "user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&timezone=Asia%2FKarachi&card_width=340&card_height=200"
+          path: profile/streak-card.svg
+          # Add STREAK_STATS_TOKEN in repository Actions secrets to include
+          # private-repository contributions. Without it, the action falls
+          # back to the workflow GITHUB_TOKEN and may show public contributions only.
+          token: ${{ secrets.STREAK_STATS_TOKEN }}
+
+      - name: Generate local profile summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@b3a5e6338c3e18d17c57d7e5e14748681ae433b0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Karachi
+          AUTO_PUSH: false
+          THEME: tokyonight
+
+      - name: Commit updated profile statistics
+        shell: bash
+        run: |
+          git add README.md profile/streak-card.svg profile-summary-card-output/tokyonight
+
+          if git diff --cached --quiet; then
+            echo "Profile statistics are already current."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update profile statistics"
+          git push
